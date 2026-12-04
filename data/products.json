@@ -1961,22 +1961,22 @@
       "description": "Layered wood sign shaped like a football field, with a player and a message like \"To coach is to touch a life forever.\" Add names if you like. Shown painted; ours is natural wood. $35. Message us to order.",
       "personalization": "Player name and number, team name, message; wood or green field",
       "price": "$35",
-      "image": "images/products/h19-stadium-field-football-sign/main.jpg",
+      "image": "images/products/h19-stadium-field-football-sign/main.jpg?v=22",
       "method": "Laser engraving",
       "updated": "2026-12-04",
       "variantLabel": "Design",
       "variants": [
         {
           "name": "Coach Thank You",
-          "image": "images/products/h19-stadium-field-football-sign/main.jpg"
+          "image": "images/products/h19-stadium-field-football-sign/main.jpg?v=22"
         },
         {
           "name": "One Team, One Heartbeat",
-          "image": "images/products/h19-stadium-field-football-sign/wood-field.jpg"
+          "image": "images/products/h19-stadium-field-football-sign/wood-field.jpg?v=22"
         },
         {
           "name": "Leave It All on the Field (green)",
-          "image": "images/products/h19-stadium-field-football-sign/green-field.jpg"
+          "image": "images/products/h19-stadium-field-football-sign/green-field.jpg?v=22"
         }
       ]
     },
