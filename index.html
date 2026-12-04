@@ -124,6 +124,11 @@ const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
    root; pages in a subfolder set VPRE='../'. */
 const variantsOf=p=>(p&&Array.isArray(p.variants)?p.variants.filter(v=>v&&v.name&&v.image):[]);
 const stylesOf=p=>(p&&Array.isArray(p.styles)?p.styles.filter(s=>s&&s.name):[]);
+/* Dependent second picker, "Type" (or p.typeLabel), for a picker option that covers several designs,
+   e.g. Military Ornaments > Branch: Army > Type: Kneeling memorial. Data: variant.types=[{name,image}].
+   The Type list is rebuilt from the picked variant; it is hidden when the variant has fewer than 2 types. */
+const typesOf=v=>(v&&Array.isArray(v.types)?v.types.filter(t=>t&&t.name&&t.image):[]);
+const tLabel=p=>p.typeLabel||'Type';
 const vsrc=u=>(typeof VPRE!=='undefined'?VPRE:'')+u;
 const vLabel=p=>p.variantLabel||'option';
 function variantPicker(p){const vs=variantsOf(p);if(!vs.length)return '';
@@ -139,20 +144,25 @@ function picks(card,p){
   const vsel=card.querySelector('.vsel'),ssel=card.querySelector('.ssel');
   const v=vsel&&vsel.value!==''?variantsOf(p)[+vsel.value]||null:null;
   const s=ssel&&ssel.value!==''?stylesOf(p)[+ssel.value]||null:null;
-  return {v,s}}
+  const tsel=card.querySelector('.tsel');
+  const t=v&&tsel&&tsel.value!==''&&!tsel.closest('.tpick').hidden?typesOf(v)[+tsel.value]||null:null;
+  return {v,s,t}}
 function applyVariant(card,p){if(!card||!p)return;
-  const {v,s}=picks(card,p);
+  const vsel0=card.querySelector('.vsel');
+  fillTypes(card,p,vsel0&&vsel0.value!==''?variantsOf(p)[+vsel0.value]||null:null);
+  const {v,s,t}=picks(card,p);
   const img=card.querySelector('[data-role="img"]');
   // Style photo: each variant can carry styleImages[], one per entry in p.styles (same order).
   // With a variant and a style picked, show that combo. Otherwise keep the side-by-side photo.
   const si=s?stylesOf(p).indexOf(s):-1;
   const styleImg=(v&&si>=0&&Array.isArray(v.styleImages)&&v.styleImages[si])||(s&&s.image)||null;
-  const src=styleImg||(v&&v.image)||p.image;
-  const names=[v&&v.name,s&&s.name].filter(Boolean);
+  const src=(t&&t.image)||styleImg||(v&&v.image)||p.image;
+  const names=[v&&v.name,t&&t.name,s&&s.name].filter(Boolean);
   if(img){img.src=vsrc(src);img.alt=names.length?`${p.title}, ${names.join(', ')}`:p.title}
   card.querySelectorAll('.vcap').forEach(c=>c.remove());
   const parts=[];
   if(v)parts.push(`${vLabel(p)}: ${v.name}`);
+  if(t)parts.push(`${tLabel(p)}: ${t.name}`);
   if(s)parts.push(`${p.styleLabel||'Style'}: ${s.name}`);
   card.querySelectorAll('.msgbtn[data-title]').forEach(b=>{b.dataset.t=`Hi LeiteMelo! I'd like to order: ${b.dataset.title}${parts.length?` (${parts.join(', ')})`:''}.\nQuantity: 1\nPersonalization: `})}
 function initVariants(root,products){if(products)window.__lmProducts=products;if(!root)return;
@@ -161,12 +171,25 @@ function initVariants(root,products){if(products)window.__lmProducts=products;if
     if(!p||(!variantsOf(p).length&&!stylesOf(p).length))return;
     card._p=p;applyVariant(card,p)});
   if(root._vbound)return;root._vbound=true;
-  root.addEventListener('change',ev=>{const sel=ev.target.closest&&ev.target.closest('.vsel,.ssel');if(!sel)return;
+  root.addEventListener('change',ev=>{const sel=ev.target.closest&&ev.target.closest('.vsel,.ssel,.tsel');if(!sel)return;
     const card=sel.closest('.card');if(!card)return;
     if(!card._p)card._p=(products||[]).find(x=>String(x.id)===String(card.dataset.id));
     if(card._p)applyVariant(card,card._p)});
 }
-$('coll').innerHTML=ps.map(p=>`<article class="card" data-id="${e(p.id)}"><div class="media"><img src="${e(p.image)}" alt="${e(p.title)}" loading="lazy" data-role="img">${p.imageTag?`<span class="tag ph">${e(p.imageTag)}</span>`:''}</div><h3>${e(p.title)}</h3><div class="picks">${variantPicker(p)}${stylePicker(p)}</div>${p.priceLabel?`<p class="plabel">${e(p.priceLabel)}</p>`:''}<p class="price">${e(p.price)}</p>${p.availability?`<p class="avail">${e(p.availability)}</p>`:''}<button class="pbtn msgbtn" data-t="${e(`Hi LeiteMelo! I'd like to order: ${p.title}.\nQuantity: 1\nPersonalization: `)}" data-title="${e(p.title)}">Personalize &amp; order</button></article>`).join('');
+function typePicker(p){const vs=variantsOf(p);if(!vs.some(v=>typesOf(v).length>1))return '';
+  const label=tLabel(p);
+  return `<label class="vpick tpick" hidden><span class="vpick-l">${e(label)}</span><select class="tsel" aria-label="${e(label)}"></select></label>`}
+function fillTypes(card,p,v){
+  const lab=card.querySelector('.tpick'),sel=card.querySelector('.tsel');if(!lab||!sel)return;
+  const ts=typesOf(v),key=v?v.name:'';
+  if(sel.dataset.for!==key){
+    sel.dataset.for=key;const label=tLabel(p);
+    sel.innerHTML=`<option value="">Choose a ${e(label.toLowerCase())}</option>`+ts.map((t,i)=>`<option value="${i}">${e(t.name)}</option>`).join('');
+    sel.value='';
+  }
+  lab.hidden=ts.length<2;
+}
+$('coll').innerHTML=ps.map(p=>`<article class="card" data-id="${e(p.id)}"><div class="media"><img src="${e(p.image)}" alt="${e(p.title)}" loading="lazy" data-role="img">${p.imageTag?`<span class="tag ph">${e(p.imageTag)}</span>`:''}</div><h3>${e(p.title)}</h3><div class="picks">${variantPicker(p)}${typePicker(p)}${stylePicker(p)}</div>${p.priceLabel?`<p class="plabel">${e(p.priceLabel)}</p>`:''}<p class="price">${e(p.price)}</p>${p.availability?`<p class="avail">${e(p.availability)}</p>`:''}<button class="pbtn msgbtn" data-t="${e(`Hi LeiteMelo! I'd like to order: ${p.title}.\nQuantity: 1\nPersonalization: `)}" data-title="${e(p.title)}">Personalize &amp; order</button></article>`).join('');
 $('coll').hidden=false;$('coll-h').textContent='The New Collection';$('coll-p').textContent='Every piece is personalized for you. Tap a product to message us — we reply with a free mockup and quote.';
 $('coll').querySelectorAll('.msgbtn').forEach(b=>b.addEventListener('click',ev=>{ev.preventDefault();openCh(b.dataset.t)}));initVariants($('coll'),ps);}catch(err){}})();
 /* Tap-to-enlarge photo viewer. Vanilla JS, no dependencies.
@@ -195,6 +218,7 @@ function galleryFor(card){
   const p=card._p||(window.__lmProducts||[]).find(x=>String(x.id)===String(card.dataset.id));const out=[];const seen=new Set();
   const add=(u,label)=>{if(!u)return;const k=basePath(pre(u));if(seen.has(k))return;seen.add(k);out.push({src:pre(u),label})};
   if(p){add(p.image,p.title);(Array.isArray(p.variants)?p.variants:[]).forEach(v=>v&&add(v.image,`${p.title}, ${v.name}`));
+    (Array.isArray(p.variants)?p.variants:[]).forEach(v=>v&&Array.isArray(v.types)&&v.types.forEach(t=>t&&add(t.image,`${p.title}, ${v.name}, ${t.name}`)));
     (Array.isArray(p.styles)?p.styles:[]).forEach(s=>s&&s.image&&add(s.image,`${p.title}, ${s.name}`))}
   const cur=card.querySelector('[data-role="img"]');
   let start=0;
