@@ -14,9 +14,10 @@ Private page at **https://lmengravings.com/review/**, which isn't linked anywher
 6. Click **Generate token** and copy the `github_pat_…` value. GitHub shows it only once.
 
 ## 2. Log in
-Open https://lmengravings.com/review/, paste the token, and tap **Log in**.
-The page checks with GitHub that the token belongs to tobotMelo and can write to **both** repos. If the check fails, you see only the login box.
-The token is saved in that browser's local storage. **Log out** removes it. If the token is lost or a device is lost, revoke it on GitHub.
+Open https://lmengravings.com/review/, type the review password, and tap **Unlock**.
+The page decrypts a stored token in the browser, then checks with GitHub that it belongs to tobotMelo and can write to **both** repos. If the check fails, you see only the login box.
+Access is saved in that browser's local storage. **Lock** removes it. If a device is lost, revoke the token on GitHub and change the review password (ask the Webmaster to re-encrypt the page).
+To use a token directly, tap **Use a GitHub token instead** and paste one created in section 1.
 
 ## 3. Review
 - Use the tabs All / Pending / Accepted / Rejected to filter.
@@ -51,5 +52,5 @@ Until a mockup exists, products use a generated placeholder in `images/placehold
 
 ## Privacy, honestly
 Proposals, notes, research ranges and hold reasons now live in the **private** repo. The public site repo contains only items you accepted, with public fields, plus the review page's code, which holds no secrets.
-The token is what protects the page: without it the page shows nothing and nothing can be changed.
+The review password is what opens the page: without it the page shows nothing and nothing can be changed. The page holds only an encrypted token, not the password and not a readable token.
 Mockup images in `images/products/` in the public repo are publicly readable, even for products that haven't been accepted.
