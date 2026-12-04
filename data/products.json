@@ -471,6 +471,234 @@
       "status": "Accepted",
       "qa": "approved",
       "priceConfirmed": true,
+      "id": "h07-home-state-ornaments",
+      "title": "Home State Ornaments",
+      "description": "Engraved state ornaments for all 50 states, Texas included, with an optional name or year. $35. Message us to order.",
+      "personalization": "Optional name or year; all 50 states, Texas included",
+      "price": "$35",
+      "image": "images/products/h07-home-state-ornaments/tx.jpg",
+      "method": "Laser engraving",
+      "updated": "2026-12-03",
+      "variantLabel": "State",
+      "variants": [
+        {
+          "name": "Texas",
+          "image": "images/products/h07-home-state-ornaments/tx.jpg"
+        },
+        {
+          "name": "Alabama",
+          "image": "images/products/h07-home-state-ornaments/al.jpg"
+        },
+        {
+          "name": "Alaska",
+          "image": "images/products/h07-home-state-ornaments/ak.jpg"
+        },
+        {
+          "name": "Arizona",
+          "image": "images/products/h07-home-state-ornaments/az.jpg"
+        },
+        {
+          "name": "Arkansas",
+          "image": "images/products/h07-home-state-ornaments/ar.jpg"
+        },
+        {
+          "name": "California",
+          "image": "images/products/h07-home-state-ornaments/ca.jpg"
+        },
+        {
+          "name": "Colorado",
+          "image": "images/products/h07-home-state-ornaments/co.jpg"
+        },
+        {
+          "name": "Connecticut",
+          "image": "images/products/h07-home-state-ornaments/ct.jpg"
+        },
+        {
+          "name": "Delaware",
+          "image": "images/products/h07-home-state-ornaments/de.jpg"
+        },
+        {
+          "name": "Florida",
+          "image": "images/products/h07-home-state-ornaments/fl.jpg"
+        },
+        {
+          "name": "Georgia",
+          "image": "images/products/h07-home-state-ornaments/ga.jpg"
+        },
+        {
+          "name": "Hawaii",
+          "image": "images/products/h07-home-state-ornaments/hi.jpg"
+        },
+        {
+          "name": "Idaho",
+          "image": "images/products/h07-home-state-ornaments/id.jpg"
+        },
+        {
+          "name": "Illinois",
+          "image": "images/products/h07-home-state-ornaments/il.jpg"
+        },
+        {
+          "name": "Indiana",
+          "image": "images/products/h07-home-state-ornaments/in.jpg"
+        },
+        {
+          "name": "Iowa",
+          "image": "images/products/h07-home-state-ornaments/ia.jpg"
+        },
+        {
+          "name": "Kansas",
+          "image": "images/products/h07-home-state-ornaments/ks.jpg"
+        },
+        {
+          "name": "Kentucky",
+          "image": "images/products/h07-home-state-ornaments/ky.jpg"
+        },
+        {
+          "name": "Louisiana",
+          "image": "images/products/h07-home-state-ornaments/la.jpg"
+        },
+        {
+          "name": "Maine",
+          "image": "images/products/h07-home-state-ornaments/me.jpg"
+        },
+        {
+          "name": "Maryland",
+          "image": "images/products/h07-home-state-ornaments/md.jpg"
+        },
+        {
+          "name": "Massachusetts",
+          "image": "images/products/h07-home-state-ornaments/ma.jpg"
+        },
+        {
+          "name": "Michigan",
+          "image": "images/products/h07-home-state-ornaments/mi.jpg"
+        },
+        {
+          "name": "Minnesota",
+          "image": "images/products/h07-home-state-ornaments/mn.jpg"
+        },
+        {
+          "name": "Mississippi",
+          "image": "images/products/h07-home-state-ornaments/ms.jpg"
+        },
+        {
+          "name": "Missouri",
+          "image": "images/products/h07-home-state-ornaments/mo.jpg"
+        },
+        {
+          "name": "Montana",
+          "image": "images/products/h07-home-state-ornaments/mt.jpg"
+        },
+        {
+          "name": "Nebraska",
+          "image": "images/products/h07-home-state-ornaments/ne.jpg"
+        },
+        {
+          "name": "Nevada",
+          "image": "images/products/h07-home-state-ornaments/nv.jpg"
+        },
+        {
+          "name": "New Hampshire",
+          "image": "images/products/h07-home-state-ornaments/nh.jpg"
+        },
+        {
+          "name": "New Jersey",
+          "image": "images/products/h07-home-state-ornaments/nj.jpg"
+        },
+        {
+          "name": "New Mexico",
+          "image": "images/products/h07-home-state-ornaments/nm.jpg"
+        },
+        {
+          "name": "New York",
+          "image": "images/products/h07-home-state-ornaments/ny.jpg"
+        },
+        {
+          "name": "North Carolina",
+          "image": "images/products/h07-home-state-ornaments/nc.jpg"
+        },
+        {
+          "name": "North Dakota",
+          "image": "images/products/h07-home-state-ornaments/nd.jpg"
+        },
+        {
+          "name": "Ohio",
+          "image": "images/products/h07-home-state-ornaments/oh.jpg"
+        },
+        {
+          "name": "Oklahoma",
+          "image": "images/products/h07-home-state-ornaments/ok.jpg"
+        },
+        {
+          "name": "Oregon",
+          "image": "images/products/h07-home-state-ornaments/or.jpg"
+        },
+        {
+          "name": "Pennsylvania",
+          "image": "images/products/h07-home-state-ornaments/pa.jpg"
+        },
+        {
+          "name": "Rhode Island",
+          "image": "images/products/h07-home-state-ornaments/ri.jpg"
+        },
+        {
+          "name": "South Carolina",
+          "image": "images/products/h07-home-state-ornaments/sc.jpg"
+        },
+        {
+          "name": "South Dakota",
+          "image": "images/products/h07-home-state-ornaments/sd.jpg"
+        },
+        {
+          "name": "Tennessee",
+          "image": "images/products/h07-home-state-ornaments/tn.jpg"
+        },
+        {
+          "name": "Utah",
+          "image": "images/products/h07-home-state-ornaments/ut.jpg"
+        },
+        {
+          "name": "Vermont",
+          "image": "images/products/h07-home-state-ornaments/vt.jpg"
+        },
+        {
+          "name": "Virginia",
+          "image": "images/products/h07-home-state-ornaments/va.jpg"
+        },
+        {
+          "name": "Washington",
+          "image": "images/products/h07-home-state-ornaments/wa.jpg"
+        },
+        {
+          "name": "West Virginia",
+          "image": "images/products/h07-home-state-ornaments/wv.jpg"
+        },
+        {
+          "name": "Wisconsin",
+          "image": "images/products/h07-home-state-ornaments/wi.jpg"
+        },
+        {
+          "name": "Wyoming",
+          "image": "images/products/h07-home-state-ornaments/wy.jpg"
+        },
+        {
+          "name": "Guam",
+          "image": "images/products/h07-home-state-ornaments/gu.jpg"
+        },
+        {
+          "name": "Puerto Rico",
+          "image": "images/products/h07-home-state-ornaments/pr.jpg"
+        },
+        {
+          "name": "Washington DC",
+          "image": "images/products/h07-home-state-ornaments/dc.jpg"
+        }
+      ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
       "id": "h13-firefighter-thank-you-sign",
       "title": "Firefighter Thank-You Sign",
       "description": "Engraved firefighter signs personalized with their name and station. $35. Message us to order. Shown painted; ours is natural wood.",
