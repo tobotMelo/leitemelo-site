@@ -1119,6 +1119,43 @@
           "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/basketball.jpg"
         }
       ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "p026-christmas-elf-cards",
+      "title": "Christmas Elf Cards",
+      "description": "A set of 5 Christmas elf trading cards. Choose a girl or boy elf, and add a name if you want. $35. Message us to order.",
+      "personalization": "Girl or boy elf; optional name",
+      "price": "$35",
+      "image": "images/products/p026-christmas-elf-cards.jpg?v=1",
+      "method": "UV printing",
+      "updated": "2026-12-03",
+      "variantLabel": "Elf",
+      "variants": [
+        {
+          "name": "Girl elf",
+          "image": "images/products/p026-christmas-elf-cards.jpg?v=1"
+        },
+        {
+          "name": "Boy elf",
+          "image": "images/products/p026-christmas-elf-cards.jpg?v=1"
+        }
+      ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "p027-custom-family-cards",
+      "title": "Custom Family Cards",
+      "description": "Send us a photo of each family member and we turn them into a custom character card. $35. Message us to order.",
+      "personalization": "Names, plus a photo of each person",
+      "price": "$35",
+      "image": "images/products/p027-custom-family-cards.jpg?v=1",
+      "method": "UV printing",
+      "updated": "2026-12-03"
     }
   ]
 }
