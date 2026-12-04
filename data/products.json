@@ -1989,30 +1989,30 @@
       "description": "Layered wood stand ups of a player in their sport, with a name plate for your player's name and team. Pick the sport below. We can't reproduce pro or college team logos or names. $35. Message us to order.",
       "personalization": "Player name and team; 5 sports",
       "price": "$35",
-      "image": "images/products/h15-sports-stand-ups/main.jpg",
+      "image": "images/products/h15-sports-stand-ups/main.jpg?v=22",
       "method": "Laser engraving",
       "updated": "2026-12-04",
       "variantLabel": "Sport",
       "variants": [
         {
           "name": "Football",
-          "image": "images/products/h15-sports-stand-ups/football.jpg"
+          "image": "images/products/h15-sports-stand-ups/football.jpg?v=22"
         },
         {
           "name": "Basketball",
-          "image": "images/products/h15-sports-stand-ups/basketball.jpg"
+          "image": "images/products/h15-sports-stand-ups/basketball.jpg?v=22"
         },
         {
           "name": "Baseball",
-          "image": "images/products/h15-sports-stand-ups/baseball.jpg"
+          "image": "images/products/h15-sports-stand-ups/baseball.jpg?v=22"
         },
         {
           "name": "Soccer",
-          "image": "images/products/h15-sports-stand-ups/soccer.jpg"
+          "image": "images/products/h15-sports-stand-ups/soccer.jpg?v=22"
         },
         {
           "name": "Hockey",
-          "image": "images/products/h15-sports-stand-ups/hockey.jpg"
+          "image": "images/products/h15-sports-stand-ups/hockey.jpg?v=22"
         }
       ]
     },
