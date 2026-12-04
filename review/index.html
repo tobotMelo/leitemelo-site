@@ -28,7 +28,7 @@
 <div class="sheet" id="rj" aria-hidden="true" role="dialog" aria-modal="true"><div class="sheetin"><button class="sclose" id="rjx" aria-label="Close">&times;</button><h3 id="rjt">Reject</h3><label>Note (optional)<textarea id="rjn" rows="3" placeholder="Why? e.g. too close to existing item, price too low…"></textarea></label><button class="btn block" id="rjok">Reject product</button></div></div>
 <script>
 const OWNER='tobotMelo',SITE='leitemelo-site',PRIV='leitemelo-products',PPATH='products.json',PUB='data/products.json',API='https://api.github.com',K='lm_review_token';
-const PUBF=['status','qa','priceConfirmed','hold','id','title','description','personalization','price','priceLabel','image','imageTag','method','availability','activeUntil','updated','variantLabel','variants','styleLabel','styles'];
+const PUBF=['status','qa','priceConfirmed','hold','id','title','description','personalization','price','priceLabel','image','imageTag','method','availability','activeUntil','updated','variantLabel','variants','styleLabel','styles','typeLabel'];
 const UNLOCK_ITER=600000,UNLOCK_BLOB='WkdiuE+EdOUoHkLBiPwjjVaJQY/zxv7w/uwtmhcOD3CDf8jOaNT0g7dDUR0t21tlp5Kh+HDQZ7ydv9aKmTLT7lYdyoqmPa/MeMgynfr6n+Gyy6n/7+/YmhPXBmEVNTZjTBI0BdiXq8wJhn82gdzmIBSstONe8+yVVaSFbljJQs1S3Tvv9h3KSBs=';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let tok=localStorage.getItem(K),data=null,sha=null,tab='Pending',busy=false,rjId=null;
