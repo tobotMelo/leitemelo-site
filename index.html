@@ -143,7 +143,11 @@ function picks(card,p){
 function applyVariant(card,p){if(!card||!p)return;
   const {v,s}=picks(card,p);
   const img=card.querySelector('[data-role="img"]');
-  const src=(s&&s.image)||(v&&v.image)||p.image;
+  // Style photo: each variant can carry styleImages[], one per entry in p.styles (same order).
+  // With a variant and a style picked, show that combo. Otherwise keep the side-by-side photo.
+  const si=s?stylesOf(p).indexOf(s):-1;
+  const styleImg=(v&&si>=0&&Array.isArray(v.styleImages)&&v.styleImages[si])||(s&&s.image)||null;
+  const src=styleImg||(v&&v.image)||p.image;
   const names=[v&&v.name,s&&s.name].filter(Boolean);
   if(img){img.src=vsrc(src);img.alt=names.length?`${p.title}, ${names.join(', ')}`:p.title}
   card.querySelectorAll('.vcap').forEach(c=>c.remove());
