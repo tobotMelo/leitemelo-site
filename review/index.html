@@ -193,8 +193,10 @@ function galleryFor(card){
     (Array.isArray(p.styles)?p.styles:[]).forEach(s=>s&&s.image&&add(s.image,`${p.title}, ${s.name}`))}
   const cur=card.querySelector('[data-role="img"]');
   let start=0;
-  if(cur){const k=basePath(cur.currentSrc||cur.src);const i=out.findIndex(o=>basePath(o.src)===k);
-    if(i>=0)start=i;else{out.unshift({src:cur.currentSrc||cur.src,label:cur.alt});start=0}}
+  // Use the src attribute (the photo the picker chose). currentSrc can still point at the previous
+  // photo until the new one has finished loading, which made the lightbox open on the wrong image.
+  if(cur){const shown=cur.getAttribute('src')||cur.currentSrc||cur.src;const k=basePath(shown);const i=out.findIndex(o=>basePath(o.src)===k);
+    if(i>=0)start=i;else{out.unshift({src:shown,label:cur.alt});start=0}}
   if(!out.length&&cur)out.push({src:cur.src,label:cur.alt});
   return {out,start};
 }
