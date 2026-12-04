@@ -1663,76 +1663,140 @@
       "variants": [
         {
           "name": "Teacher",
-          "image": "images/products/h14-educational-ornaments/teacher.jpg"
+          "image": "images/products/h14-educational-ornaments/teacher.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/teacher-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/teacher-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Bus Driver",
-          "image": "images/products/h14-educational-ornaments/bus-driver.jpg"
+          "image": "images/products/h14-educational-ornaments/bus-driver.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/bus-driver-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/bus-driver-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Coach",
-          "image": "images/products/h14-educational-ornaments/coach.jpg"
+          "image": "images/products/h14-educational-ornaments/coach.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/coach-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/coach-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Counselor",
-          "image": "images/products/h14-educational-ornaments/counselor.jpg"
+          "image": "images/products/h14-educational-ornaments/counselor.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/counselor-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/counselor-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Librarian",
-          "image": "images/products/h14-educational-ornaments/librarian.jpg"
+          "image": "images/products/h14-educational-ornaments/librarian.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/librarian-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/librarian-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Principal",
-          "image": "images/products/h14-educational-ornaments/principal.jpg"
+          "image": "images/products/h14-educational-ornaments/principal.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/principal-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/principal-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Vice Principal",
-          "image": "images/products/h14-educational-ornaments/vice-principal.jpg"
+          "image": "images/products/h14-educational-ornaments/vice-principal.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/vice-principal-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/vice-principal-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Secretary",
-          "image": "images/products/h14-educational-ornaments/secretary.jpg"
+          "image": "images/products/h14-educational-ornaments/secretary.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/secretary-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/secretary-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Support Teacher",
-          "image": "images/products/h14-educational-ornaments/support-teacher.jpg"
+          "image": "images/products/h14-educational-ornaments/support-teacher.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/support-teacher-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/support-teacher-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Educator",
-          "image": "images/products/h14-educational-ornaments/educator.jpg"
+          "image": "images/products/h14-educational-ornaments/educator.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/educator-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/educator-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Education Worker",
-          "image": "images/products/h14-educational-ornaments/education-worker.jpg"
+          "image": "images/products/h14-educational-ornaments/education-worker.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/education-worker-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/education-worker-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Crossing Guard",
-          "image": "images/products/h14-educational-ornaments/crossing-guard.jpg"
+          "image": "images/products/h14-educational-ornaments/crossing-guard.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/crossing-guard-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/crossing-guard-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Caretaker",
-          "image": "images/products/h14-educational-ornaments/caretaker.jpg"
+          "image": "images/products/h14-educational-ornaments/caretaker.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/caretaker-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/caretaker-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Custodian",
-          "image": "images/products/h14-educational-ornaments/custodian.jpg"
+          "image": "images/products/h14-educational-ornaments/custodian.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/custodian-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/custodian-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Maintenance",
-          "image": "images/products/h14-educational-ornaments/maintenance.jpg"
+          "image": "images/products/h14-educational-ornaments/maintenance.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/maintenance-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/maintenance-without-icons.jpg?v=16"
+          ]
         },
         {
           "name": "Volunteer",
-          "image": "images/products/h14-educational-ornaments/volunteer.jpg"
+          "image": "images/products/h14-educational-ornaments/volunteer.jpg",
+          "styleImages": [
+            "images/products/h14-educational-ornaments/styles/volunteer-with-icons.jpg?v=16",
+            "images/products/h14-educational-ornaments/styles/volunteer-without-icons.jpg?v=16"
+          ]
         }
       ],
       "styleLabel": "Style",
       "styles": [
         {
-          "name": "With icons (left)"
+          "name": "With icons"
         },
         {
-          "name": "Without icons (right)"
+          "name": "Without icons"
         }
       ]
     },
