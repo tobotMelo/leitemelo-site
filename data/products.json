@@ -12,7 +12,7 @@
       "description": "An engraved ornament of your dog's breed, with an optional name. Pick your breed below. $35. Message us to order.",
       "personalization": "Pet name; choose from 100 breeds",
       "price": "$35",
-      "image": "images/products/h01-adorable-dog-ornaments/afghan-hound.jpg",
+      "image": "images/products/h01-adorable-dog-ornaments.jpg",
       "method": "Laser engraving",
       "updated": "2026-12-03",
       "variantLabel": "Breed",
@@ -274,7 +274,7 @@
           "image": "images/products/h01-adorable-dog-ornaments/italian-greyhound.jpg"
         },
         {
-          "name": "Jack Russel",
+          "name": "Jack Russell",
           "image": "images/products/h01-adorable-dog-ornaments/jack-russel.jpg"
         },
         {
