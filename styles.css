@@ -230,3 +230,22 @@ button.ico{background:none;border:0;cursor:pointer;padding:0;color:inherit}
 .vpick select{min-height:4.2rem;font-size:1.5rem;padding:.8rem 3.4rem .8rem 1.1rem;background-position:right 1.1rem center}
 .tag.vcap{left:auto;right:.8rem;top:.8rem;bottom:auto;background:#fff;color:var(--ink);text-transform:none;letter-spacing:.02em;font-size:1.15rem}
 .rvcard .tag.vcap{left:auto;right:.8rem;top:auto;bottom:.8rem}
+
+/* v14: show the whole product in every product tile (never crop), and tap-to-enlarge viewer */
+.coll .media img,.rvcard .media img{object-fit:contain}
+.coll .media,.rvcard .media{background:#f4f1ec;cursor:zoom-in}
+@media(hover:hover){.coll .card:hover .media img,.rvcard:hover .media img{transform:none}}
+body.lb-open{overflow:hidden}
+.lb{position:fixed;inset:0;z-index:200;background:#0e0c0a;display:flex;align-items:center;justify-content:center;touch-action:none;-webkit-user-select:none;user-select:none;overscroll-behavior:contain}
+.lb[hidden]{display:none}
+.lb-stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none}
+.lb-img{max-width:100vw;max-height:100svh;width:auto;height:auto;object-fit:contain;transform-origin:center center;transition:transform .18s ease;will-change:transform;-webkit-touch-callout:none}
+.lb.zoomed .lb-img{transition:none;cursor:grab}
+.lb-x,.lb-nav{position:absolute;z-index:2;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#1a1a1a;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 16px #0005;padding:0;line-height:1}
+.lb-x{top:calc(1.2rem + env(safe-area-inset-top));right:1.2rem;width:4.6rem;height:4.6rem;font-size:3.2rem}
+.lb-nav{top:50%;transform:translateY(-50%);width:4.6rem;height:4.6rem;font-size:3.4rem}
+.lb-prev{left:1rem}.lb-next{right:1rem}
+.lb-nav[hidden]{display:none}
+.lb-count{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(1.4rem + env(safe-area-inset-bottom));margin:0;color:#fff;font-size:1.3rem;letter-spacing:.08em;background:rgba(0,0,0,.35);padding:.4rem 1rem;border-radius:2rem}
+.lb-hint{position:absolute;left:50%;transform:translateX(-50%);top:calc(1.8rem + env(safe-area-inset-top));margin:0;color:#fff;font-size:1.25rem;background:rgba(0,0,0,.35);padding:.5rem 1.2rem;border-radius:2rem;transition:opacity .4s;pointer-events:none}
+.lb-hint.hide{opacity:0}
