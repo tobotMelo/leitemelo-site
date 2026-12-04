@@ -1816,7 +1816,37 @@
       "variants": [
         {
           "name": "Army",
-          "image": "images/products/h17-military-ornaments/army.jpg"
+          "image": "images/products/h17-military-ornaments/army.jpg",
+          "types": [
+            {
+              "name": "Female Field Uniform",
+              "image": "images/products/h17-military-ornaments/army-female-field-uniform.jpg?v=27"
+            },
+            {
+              "name": "Female Formal Uniform",
+              "image": "images/products/h17-military-ornaments/army-female-formal-uniform.jpg?v=27"
+            },
+            {
+              "name": "Male Formal Uniform",
+              "image": "images/products/h17-military-ornaments/army-male-formal-uniform.jpg?v=27"
+            },
+            {
+              "name": "Texts Design",
+              "image": "images/products/h17-military-ornaments/army-texts-design.jpg?v=27"
+            },
+            {
+              "name": "Veteran",
+              "image": "images/products/h17-military-ornaments/army-veteran.jpg?v=27"
+            },
+            {
+              "name": "Gun Memorial",
+              "image": "images/products/h17-military-ornaments/army-gun-memorial.jpg?v=27"
+            },
+            {
+              "name": "Kneeling Memorial",
+              "image": "images/products/h17-military-ornaments/army-kneeling-memorial.jpg?v=27"
+            }
+          ]
         },
         {
           "name": "Navy",
@@ -1834,7 +1864,8 @@
           "name": "Coast Guard",
           "image": "images/products/h17-military-ornaments/coast-guard.jpg"
         }
-      ]
+      ],
+      "typeLabel": "Type"
     },
     {
       "status": "Accepted",
