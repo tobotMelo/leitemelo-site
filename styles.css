@@ -249,3 +249,13 @@ body.lb-open{overflow:hidden}
 .lb-count{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(1.4rem + env(safe-area-inset-bottom));margin:0;color:#fff;font-size:1.3rem;letter-spacing:.08em;background:rgba(0,0,0,.35);padding:.4rem 1rem;border-radius:2rem}
 .lb-hint{position:absolute;left:50%;transform:translateX(-50%);top:calc(1.8rem + env(safe-area-inset-top));margin:0;color:#fff;font-size:1.25rem;background:rgba(0,0,0,.35);padding:.5rem 1.2rem;border-radius:2rem;transition:opacity .4s;pointer-events:none}
 .lb-hint.hide{opacity:0}
+
+/* v17: cards without description / personalize / category label. Row alignment via subgrid:
+   photo | title | pickers | price | button line up across neighbouring cards. */
+.coll{row-gap:0}
+.coll .card{display:grid;grid-template-rows:subgrid;grid-row:span 5;align-content:start;row-gap:0;margin-bottom:2.8rem}
+@media(min-width:750px){.coll .card{margin-bottom:4rem}}
+@media(min-width:990px){.coll .card{margin-bottom:4.8rem}}
+.coll .card>h3{margin:1.2rem 0 .2rem}
+.coll .card>.price{margin:.6rem 0 1rem}
+.coll .pbtn{margin-top:0}
