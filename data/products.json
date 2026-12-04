@@ -836,72 +836,132 @@
       "variants": [
         {
           "name": "Anniversary",
-          "image": "images/products/h02-milestones-memories-ornaments/anniversary.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/anniversary.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/anniversary-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/anniversary-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "Baby on the Way",
-          "image": "images/products/h02-milestones-memories-ornaments/baby-on-the-way.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/baby-on-the-way.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/baby-on-the-way-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/baby-on-the-way-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "Stork",
-          "image": "images/products/h02-milestones-memories-ornaments/stork.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/stork.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/stork-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/stork-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "Engaged",
-          "image": "images/products/h02-milestones-memories-ornaments/engaged.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/engaged.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/engaged-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/engaged-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "First Christmas",
-          "image": "images/products/h02-milestones-memories-ornaments/first-christmas.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/first-christmas.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/first-christmas-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/first-christmas-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "First Home",
-          "image": "images/products/h02-milestones-memories-ornaments/first-home.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/first-home.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/first-home-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/first-home-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "Forever Loved (Cat)",
-          "image": "images/products/h02-milestones-memories-ornaments/forever-loved-cat.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/forever-loved-cat.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/forever-loved-cat-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/forever-loved-cat-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "Forever Loved (Dog)",
-          "image": "images/products/h02-milestones-memories-ornaments/forever-loved-dog.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/forever-loved-dog.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/forever-loved-dog-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/forever-loved-dog-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "Retirement",
-          "image": "images/products/h02-milestones-memories-ornaments/retirement.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/retirement.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/retirement-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/retirement-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "Memorial",
-          "image": "images/products/h02-milestones-memories-ornaments/memorial.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/memorial.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/memorial-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/memorial-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "Just Married",
-          "image": "images/products/h02-milestones-memories-ornaments/just-married.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/just-married.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/just-married-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/just-married-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "New Apartment",
-          "image": "images/products/h02-milestones-memories-ornaments/new-apartment.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/new-apartment.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/new-apartment-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/new-apartment-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "Graduation",
-          "image": "images/products/h02-milestones-memories-ornaments/graduation.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/graduation.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/graduation-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/graduation-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "New Home",
-          "image": "images/products/h02-milestones-memories-ornaments/new-home.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/new-home.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/new-home-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/new-home-no-text.jpg?v=16"
+          ]
         },
         {
           "name": "New Job",
-          "image": "images/products/h02-milestones-memories-ornaments/new-job.jpg?v=15"
+          "image": "images/products/h02-milestones-memories-ornaments/new-job.jpg?v=15",
+          "styleImages": [
+            "images/products/h02-milestones-memories-ornaments/styles/new-job-with-text.jpg?v=16",
+            "images/products/h02-milestones-memories-ornaments/styles/new-job-no-text.jpg?v=16"
+          ]
         }
       ],
       "styleLabel": "Style",
       "styles": [
         {
-          "name": "Texts (left)"
+          "name": "With text"
         },
         {
-          "name": "No texts (right)"
+          "name": "No text"
         }
       ]
     },
