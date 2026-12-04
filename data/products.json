@@ -1850,7 +1850,37 @@
         },
         {
           "name": "Navy",
-          "image": "images/products/h17-military-ornaments/navy.jpg"
+          "image": "images/products/h17-military-ornaments/navy.jpg",
+          "types": [
+            {
+              "name": "Female Formal Uniform",
+              "image": "images/products/h17-military-ornaments/navy-female-formal-uniform.jpg?v=27"
+            },
+            {
+              "name": "Male Field Uniform",
+              "image": "images/products/h17-military-ornaments/navy-male-field-uniform.jpg?v=27"
+            },
+            {
+              "name": "Male Formal Uniform",
+              "image": "images/products/h17-military-ornaments/navy-male-formal-uniform.jpg?v=27"
+            },
+            {
+              "name": "Texts Design",
+              "image": "images/products/h17-military-ornaments/navy-texts-design.jpg?v=27"
+            },
+            {
+              "name": "Veteran",
+              "image": "images/products/h17-military-ornaments/navy-veteran.jpg?v=27"
+            },
+            {
+              "name": "Gun Memorial",
+              "image": "images/products/h17-military-ornaments/navy-gun-memorial.jpg?v=27"
+            },
+            {
+              "name": "Kneeling Memorial",
+              "image": "images/products/h17-military-ornaments/navy-kneeling-memorial.jpg?v=27"
+            }
+          ]
         },
         {
           "name": "Air Force",
