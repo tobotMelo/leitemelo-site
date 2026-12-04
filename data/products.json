@@ -1521,15 +1521,15 @@
       "variants": [
         {
           "name": "USA",
-          "image": "images/products/h08-usa-ornaments/usa.jpg?v=15"
+          "image": "images/products/h08-usa-ornaments/usa.jpg?v=19"
         },
         {
           "name": "Land of the Free",
-          "image": "images/products/h08-usa-ornaments/land-of-the-free.jpg?v=15"
+          "image": "images/products/h08-usa-ornaments/land-of-the-free.jpg?v=19"
         },
         {
           "name": "Sweet Land of Liberty",
-          "image": "images/products/h08-usa-ornaments/sweet-land-of-liberty.jpg?v=15"
+          "image": "images/products/h08-usa-ornaments/sweet-land-of-liberty.jpg?v=19"
         }
       ]
     },
