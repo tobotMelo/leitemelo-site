@@ -2870,25 +2870,108 @@
       "variants": [
         {
           "name": "Football",
-          "image": "images/products/h15-sports-stand-ups/football.jpg?v=22"
+          "image": "images/products/h15-sports-stand-ups/football.jpg?v=22",
+          "types": [
+            {
+              "name": "Pose 1",
+              "image": "images/products/h15-sports-stand-ups/football-pose-1.jpg?v=29"
+            },
+            {
+              "name": "Pose 2",
+              "image": "images/products/h15-sports-stand-ups/football-pose-2.jpg?v=29"
+            },
+            {
+              "name": "Pose 3",
+              "image": "images/products/h15-sports-stand-ups/football-pose-3.jpg?v=29"
+            },
+            {
+              "name": "Pose 4",
+              "image": "images/products/h15-sports-stand-ups/football-pose-4.jpg?v=29"
+            },
+            {
+              "name": "Pose 5",
+              "image": "images/products/h15-sports-stand-ups/football-pose-5.jpg?v=29"
+            }
+          ]
         },
         {
           "name": "Basketball",
-          "image": "images/products/h15-sports-stand-ups/basketball.jpg?v=22"
+          "image": "images/products/h15-sports-stand-ups/basketball.jpg?v=22",
+          "types": [
+            {
+              "name": "Pose 1",
+              "image": "images/products/h15-sports-stand-ups/basketball-pose-1.jpg?v=29"
+            },
+            {
+              "name": "Pose 3",
+              "image": "images/products/h15-sports-stand-ups/basketball-pose-3.jpg?v=29"
+            },
+            {
+              "name": "Pose 4",
+              "image": "images/products/h15-sports-stand-ups/basketball-pose-4.jpg?v=29"
+            },
+            {
+              "name": "Pose 5",
+              "image": "images/products/h15-sports-stand-ups/basketball-pose-5.jpg?v=29"
+            }
+          ]
         },
         {
           "name": "Baseball",
-          "image": "images/products/h15-sports-stand-ups/baseball.jpg?v=22"
+          "image": "images/products/h15-sports-stand-ups/baseball.jpg?v=22",
+          "types": [
+            {
+              "name": "Pose 1",
+              "image": "images/products/h15-sports-stand-ups/baseball-pose-1.jpg?v=29"
+            },
+            {
+              "name": "Pose 3",
+              "image": "images/products/h15-sports-stand-ups/baseball-pose-3.jpg?v=29"
+            },
+            {
+              "name": "Pose 4",
+              "image": "images/products/h15-sports-stand-ups/baseball-pose-4.jpg?v=29"
+            }
+          ]
         },
         {
           "name": "Soccer",
-          "image": "images/products/h15-sports-stand-ups/soccer.jpg?v=22"
+          "image": "images/products/h15-sports-stand-ups/soccer.jpg?v=22",
+          "types": [
+            {
+              "name": "Pose 1",
+              "image": "images/products/h15-sports-stand-ups/soccer-pose-1.jpg?v=29"
+            },
+            {
+              "name": "Pose 2",
+              "image": "images/products/h15-sports-stand-ups/soccer-pose-2.jpg?v=29"
+            },
+            {
+              "name": "Pose 3",
+              "image": "images/products/h15-sports-stand-ups/soccer-pose-3.jpg?v=29"
+            }
+          ]
         },
         {
           "name": "Hockey",
-          "image": "images/products/h15-sports-stand-ups/hockey.jpg?v=22"
+          "image": "images/products/h15-sports-stand-ups/hockey.jpg?v=22",
+          "types": [
+            {
+              "name": "Pose 1",
+              "image": "images/products/h15-sports-stand-ups/hockey-pose-1.jpg?v=29"
+            },
+            {
+              "name": "Pose 2",
+              "image": "images/products/h15-sports-stand-ups/hockey-pose-2.jpg?v=29"
+            },
+            {
+              "name": "Pose 3",
+              "image": "images/products/h15-sports-stand-ups/hockey-pose-3.jpg?v=29"
+            }
+          ]
         }
-      ]
+      ],
+      "typeLabel": "Type"
     },
     {
       "status": "Accepted",
