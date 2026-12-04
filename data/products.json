@@ -2674,7 +2674,26 @@
       "price": "$35",
       "image": "images/products/h20-running-ornaments/main.jpg?v=22",
       "method": "Laser engraving",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "Female with icons",
+          "image": "images/products/h20-running-ornaments/female-with-icons.jpg?v=26"
+        },
+        {
+          "name": "Female without icons",
+          "image": "images/products/h20-running-ornaments/female-without-icons.jpg?v=26"
+        },
+        {
+          "name": "Male with icons",
+          "image": "images/products/h20-running-ornaments/male-with-icons.jpg?v=26"
+        },
+        {
+          "name": "Male without icons",
+          "image": "images/products/h20-running-ornaments/male-without-icons.jpg?v=26"
+        }
+      ]
     },
     {
       "status": "Accepted",
