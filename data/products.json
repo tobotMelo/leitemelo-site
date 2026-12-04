@@ -1279,6 +1279,90 @@
           "name": "Without icons (right)"
         }
       ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "h17-military-ornaments",
+      "title": "Military Ornaments",
+      "description": "Engraved military ornaments for the Army, Navy, Air Force, Marines and Coast Guard, with an optional name. Shown painted; ours is natural wood. $35. Message us to order.",
+      "personalization": "Optional name; 5 branches",
+      "price": "$35",
+      "image": "images/products/h17-military-ornaments/main.jpg",
+      "method": "Laser engraving",
+      "updated": "2026-12-04",
+      "variantLabel": "Branch",
+      "variants": [
+        {
+          "name": "Army",
+          "image": "images/products/h17-military-ornaments/army.jpg"
+        },
+        {
+          "name": "Navy",
+          "image": "images/products/h17-military-ornaments/navy.jpg"
+        },
+        {
+          "name": "Air Force",
+          "image": "images/products/h17-military-ornaments/air-force.jpg"
+        },
+        {
+          "name": "Marines",
+          "image": "images/products/h17-military-ornaments/marines.jpg"
+        },
+        {
+          "name": "Coast Guard",
+          "image": "images/products/h17-military-ornaments/coast-guard.jpg"
+        }
+      ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "h18-military-signage",
+      "title": "Military Signage",
+      "description": "Layered wood signs with a soldier, sailor or squad in front of a flag, personalized with a name and rank. Shown painted; ours is natural wood. $35. Message us to order.",
+      "personalization": "Name and rank; 8 designs",
+      "price": "$35",
+      "image": "images/products/h18-military-signage/main.jpg",
+      "method": "Laser engraving",
+      "updated": "2026-12-04",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "Salute",
+          "image": "images/products/h18-military-signage/salute.jpg"
+        },
+        {
+          "name": "Soldier with US Flag",
+          "image": "images/products/h18-military-signage/soldier-us-flag.jpg"
+        },
+        {
+          "name": "Rifleman",
+          "image": "images/products/h18-military-signage/rifleman.jpg"
+        },
+        {
+          "name": "Fallen Soldier",
+          "image": "images/products/h18-military-signage/fallen-soldier.jpg"
+        },
+        {
+          "name": "Sailor and Anchor",
+          "image": "images/products/h18-military-signage/sailor-anchor.jpg"
+        },
+        {
+          "name": "Navy Anchor",
+          "image": "images/products/h18-military-signage/navy-anchor.jpg"
+        },
+        {
+          "name": "Squad with US Flag",
+          "image": "images/products/h18-military-signage/squad-us-flag.jpg"
+        },
+        {
+          "name": "Squad with Black Flag",
+          "image": "images/products/h18-military-signage/squad-black-flag.jpg"
+        }
+      ]
     }
   ]
 }
