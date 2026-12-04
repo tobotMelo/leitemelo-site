@@ -1918,7 +1918,37 @@
         },
         {
           "name": "Coast Guard",
-          "image": "images/products/h17-military-ornaments/coast-guard.jpg"
+          "image": "images/products/h17-military-ornaments/coast-guard.jpg",
+          "types": [
+            {
+              "name": "Female Field Uniform",
+              "image": "images/products/h17-military-ornaments/coast-guard-female-field-uniform.jpg?v=27"
+            },
+            {
+              "name": "Female Formal Uniform",
+              "image": "images/products/h17-military-ornaments/coast-guard-female-formal-uniform.jpg?v=27"
+            },
+            {
+              "name": "Male Field Uniform",
+              "image": "images/products/h17-military-ornaments/coast-guard-male-field-uniform.jpg?v=27"
+            },
+            {
+              "name": "Texts Design",
+              "image": "images/products/h17-military-ornaments/coast-guard-texts-design.jpg?v=27"
+            },
+            {
+              "name": "Veteran",
+              "image": "images/products/h17-military-ornaments/coast-guard-veteran.jpg?v=27"
+            },
+            {
+              "name": "Gun Memorial",
+              "image": "images/products/h17-military-ornaments/coast-guard-gun-memorial.jpg?v=27"
+            },
+            {
+              "name": "Kneeling Memorial",
+              "image": "images/products/h17-military-ornaments/coast-guard-kneeling-memorial.jpg?v=27"
+            }
+          ]
         }
       ],
       "typeLabel": "Type"
