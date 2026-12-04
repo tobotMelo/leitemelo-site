@@ -1848,41 +1848,60 @@
       "image": "images/products/h18-military-signage/main.jpg?v=22",
       "method": "Laser engraving",
       "updated": "2026-12-04",
-      "variantLabel": "Design",
+      "variantLabel": "Branch",
       "variants": [
+        {
+          "name": "Army",
+          "image": "images/products/h18-military-signage/soldier-us-flag.jpg",
+          "types": [
+            {
+              "name": "Pose 1",
+              "image": "images/products/h18-military-signage/soldier-us-flag.jpg"
+            },
+            {
+              "name": "Pose 2",
+              "image": "images/products/h18-military-signage/rifleman.jpg"
+            },
+            {
+              "name": "Memorial",
+              "image": "images/products/h18-military-signage/fallen-soldier.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Navy",
+          "image": "images/products/h18-military-signage/sailor-anchor.jpg",
+          "types": [
+            {
+              "name": "Pose",
+              "image": "images/products/h18-military-signage/sailor-anchor.jpg"
+            },
+            {
+              "name": "Tribute",
+              "image": "images/products/h18-military-signage/navy-anchor.jpg"
+            }
+          ]
+        },
         {
           "name": "Salute",
           "image": "images/products/h18-military-signage/salute.jpg"
         },
         {
-          "name": "Soldier with US Flag",
-          "image": "images/products/h18-military-signage/soldier-us-flag.jpg"
-        },
-        {
-          "name": "Rifleman",
-          "image": "images/products/h18-military-signage/rifleman.jpg"
-        },
-        {
-          "name": "Fallen Soldier",
-          "image": "images/products/h18-military-signage/fallen-soldier.jpg"
-        },
-        {
-          "name": "Sailor and Anchor",
-          "image": "images/products/h18-military-signage/sailor-anchor.jpg"
-        },
-        {
-          "name": "Navy Anchor",
-          "image": "images/products/h18-military-signage/navy-anchor.jpg"
-        },
-        {
-          "name": "Squad with US Flag",
-          "image": "images/products/h18-military-signage/squad-us-flag.jpg"
-        },
-        {
-          "name": "Squad with Black Flag",
-          "image": "images/products/h18-military-signage/squad-black-flag.jpg"
+          "name": "Squad",
+          "image": "images/products/h18-military-signage/squad-us-flag.jpg",
+          "types": [
+            {
+              "name": "US Flag",
+              "image": "images/products/h18-military-signage/squad-us-flag.jpg"
+            },
+            {
+              "name": "Black Flag",
+              "image": "images/products/h18-military-signage/squad-black-flag.jpg"
+            }
+          ]
         }
-      ]
+      ],
+      "typeLabel": "Type"
     },
     {
       "status": "Accepted",
