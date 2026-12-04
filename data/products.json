@@ -1890,67 +1890,714 @@
       "priceConfirmed": true,
       "id": "h16-sports-signage",
       "title": "Sports Signage",
-      "description": "Layered wood signs with a player from their sport, personalized with your player's name and number. Pick the sport below. We can't reproduce pro or college team logos or names. Shown in black; we can make it in natural wood. $35. Message us to order.",
-      "personalization": "Name and number; 13 sports",
+      "description": "Layered wood signs with a player from their sport, personalized with your player's name and number. Pick the sport, then the design. We can't reproduce pro or college team logos or names. Shown in black; we can make it in natural wood. $35. Message us to order.",
+      "personalization": "Name and number; 44 sports, 116 designs",
       "price": "$35",
-      "image": "images/products/h16-sports-signage/main.jpg?v=23",
+      "image": "images/products/h16-sports-signage/main.jpg?v=25",
       "method": "Laser engraving",
       "updated": "2026-12-04",
       "variantLabel": "Sport",
       "variants": [
         {
           "name": "Baseball",
-          "image": "images/products/h16-sports-signage/baseball.jpg?v=23"
+          "image": "images/products/h16-sports-signage/baseball__player.jpg?v=25",
+          "types": [
+            {
+              "name": "Player",
+              "image": "images/products/h16-sports-signage/baseball__player.jpg?v=25"
+            },
+            {
+              "name": "Horizontal",
+              "image": "images/products/h16-sports-signage/baseball__horizontal.jpg?v=25"
+            },
+            {
+              "name": "Vertical",
+              "image": "images/products/h16-sports-signage/baseball__vertical.jpg?v=25"
+            },
+            {
+              "name": "Expansion",
+              "image": "images/products/h16-sports-signage/baseball__expansion.jpg?v=25"
+            },
+            {
+              "name": "Female 1",
+              "image": "images/products/h16-sports-signage/baseball__female-1.jpg?v=25"
+            },
+            {
+              "name": "Female 2",
+              "image": "images/products/h16-sports-signage/baseball__female-2.jpg?v=25"
+            },
+            {
+              "name": "Male 1",
+              "image": "images/products/h16-sports-signage/baseball__male-1.jpg?v=25"
+            },
+            {
+              "name": "Male 2",
+              "image": "images/products/h16-sports-signage/baseball__male-2.jpg?v=25"
+            }
+          ]
         },
         {
           "name": "Basketball",
-          "image": "images/products/h16-sports-signage/basketball.jpg?v=23"
+          "image": "images/products/h16-sports-signage/basketball__player.jpg?v=25",
+          "types": [
+            {
+              "name": "Player",
+              "image": "images/products/h16-sports-signage/basketball__player.jpg?v=25"
+            },
+            {
+              "name": "Horizontal",
+              "image": "images/products/h16-sports-signage/basketball__horizontal.jpg?v=25"
+            },
+            {
+              "name": "Vertical",
+              "image": "images/products/h16-sports-signage/basketball__vertical.jpg?v=25"
+            },
+            {
+              "name": "Expansion",
+              "image": "images/products/h16-sports-signage/basketball__expansion.jpg?v=25"
+            },
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/basketball__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/basketball__male.jpg?v=25"
+            }
+          ]
         },
         {
           "name": "Football",
-          "image": "images/products/h16-sports-signage/football.jpg?v=23"
+          "image": "images/products/h16-sports-signage/football__player.jpg?v=25",
+          "types": [
+            {
+              "name": "Player",
+              "image": "images/products/h16-sports-signage/football__player.jpg?v=25"
+            },
+            {
+              "name": "Horizontal",
+              "image": "images/products/h16-sports-signage/football__horizontal.jpg?v=25"
+            },
+            {
+              "name": "Vertical",
+              "image": "images/products/h16-sports-signage/football__vertical.jpg?v=25"
+            },
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/football__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/football__male.jpg?v=25"
+            },
+            {
+              "name": "Expansion 4",
+              "image": "images/products/h16-sports-signage/football__expansion-4.jpg?v=25"
+            }
+          ]
         },
         {
           "name": "Soccer",
-          "image": "images/products/h16-sports-signage/soccer.jpg?v=23"
+          "image": "images/products/h16-sports-signage/soccer__player.jpg?v=25",
+          "types": [
+            {
+              "name": "Player",
+              "image": "images/products/h16-sports-signage/soccer__player.jpg?v=25"
+            },
+            {
+              "name": "Horizontal",
+              "image": "images/products/h16-sports-signage/soccer__horizontal.jpg?v=25"
+            },
+            {
+              "name": "Vertical",
+              "image": "images/products/h16-sports-signage/soccer__vertical.jpg?v=25"
+            },
+            {
+              "name": "Expansion",
+              "image": "images/products/h16-sports-signage/soccer__expansion.jpg?v=25"
+            }
+          ]
         },
         {
           "name": "Hockey",
-          "image": "images/products/h16-sports-signage/hockey.jpg?v=23"
-        },
-        {
-          "name": "Volleyball",
-          "image": "images/products/h16-sports-signage/volleyball.jpg?v=23"
+          "image": "images/products/h16-sports-signage/hockey__player.jpg?v=25",
+          "types": [
+            {
+              "name": "Player",
+              "image": "images/products/h16-sports-signage/hockey__player.jpg?v=25"
+            },
+            {
+              "name": "Horizontal",
+              "image": "images/products/h16-sports-signage/hockey__horizontal.jpg?v=25"
+            },
+            {
+              "name": "Vertical",
+              "image": "images/products/h16-sports-signage/hockey__vertical.jpg?v=25"
+            },
+            {
+              "name": "Expansion",
+              "image": "images/products/h16-sports-signage/hockey__expansion.jpg?v=25"
+            },
+            {
+              "name": "Expansion 2",
+              "image": "images/products/h16-sports-signage/hockey__expansion-2.jpg?v=25"
+            }
+          ]
         },
         {
           "name": "Golf",
-          "image": "images/products/h16-sports-signage/golf.jpg?v=23"
+          "image": "images/products/h16-sports-signage/golf__player.jpg?v=25",
+          "types": [
+            {
+              "name": "Player",
+              "image": "images/products/h16-sports-signage/golf__player.jpg?v=25"
+            },
+            {
+              "name": "Horizontal",
+              "image": "images/products/h16-sports-signage/golf__horizontal.jpg?v=25"
+            },
+            {
+              "name": "Vertical",
+              "image": "images/products/h16-sports-signage/golf__vertical.jpg?v=25"
+            },
+            {
+              "name": "Expansion 2",
+              "image": "images/products/h16-sports-signage/golf__expansion-2.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Volleyball",
+          "image": "images/products/h16-sports-signage/volleyball__expansion.jpg?v=25",
+          "types": [
+            {
+              "name": "Expansion",
+              "image": "images/products/h16-sports-signage/volleyball__expansion.jpg?v=25"
+            },
+            {
+              "name": "Male 1",
+              "image": "images/products/h16-sports-signage/volleyball__male-1.jpg?v=25"
+            },
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/volleyball__female.jpg?v=25"
+            },
+            {
+              "name": "Male 2",
+              "image": "images/products/h16-sports-signage/volleyball__male-2.jpg?v=25"
+            }
+          ]
         },
         {
           "name": "Tennis",
-          "image": "images/products/h16-sports-signage/tennis.jpg?v=23"
+          "image": "images/products/h16-sports-signage/tennis__male.jpg?v=25",
+          "types": [
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/tennis__male.jpg?v=25"
+            },
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/tennis__female.jpg?v=25"
+            }
+          ]
         },
         {
           "name": "Lacrosse",
-          "image": "images/products/h16-sports-signage/lacrosse.jpg?v=23"
+          "image": "images/products/h16-sports-signage/lacrosse__expansion.jpg?v=25",
+          "types": [
+            {
+              "name": "Expansion",
+              "image": "images/products/h16-sports-signage/lacrosse__expansion.jpg?v=25"
+            },
+            {
+              "name": "Expansion 2",
+              "image": "images/products/h16-sports-signage/lacrosse__expansion-2.jpg?v=25"
+            }
+          ]
         },
         {
           "name": "Swimming",
-          "image": "images/products/h16-sports-signage/swimming.jpg?v=23"
+          "image": "images/products/h16-sports-signage/swimming__male.jpg?v=25",
+          "types": [
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/swimming__male.jpg?v=25"
+            },
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/swimming__female.jpg?v=25"
+            }
+          ]
         },
         {
           "name": "Gymnastics",
-          "image": "images/products/h16-sports-signage/gymnastics.jpg?v=23"
+          "image": "images/products/h16-sports-signage/gymnastics__gymnastics.jpg?v=25"
         },
         {
           "name": "Boxing",
-          "image": "images/products/h16-sports-signage/boxing.jpg?v=23"
+          "image": "images/products/h16-sports-signage/boxing__boxing.jpg?v=25"
         },
         {
           "name": "Martial Arts",
-          "image": "images/products/h16-sports-signage/martial-arts.jpg?v=23"
+          "image": "images/products/h16-sports-signage/martial-arts__male.jpg?v=25",
+          "types": [
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/martial-arts__male.jpg?v=25"
+            },
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/martial-arts__female.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Cheerleading",
+          "image": "images/products/h16-sports-signage/cheerleading__expansion.jpg?v=25",
+          "types": [
+            {
+              "name": "Expansion",
+              "image": "images/products/h16-sports-signage/cheerleading__expansion.jpg?v=25"
+            },
+            {
+              "name": "Cheerleading 1",
+              "image": "images/products/h16-sports-signage/cheerleading__cheerleading-1.jpg?v=25"
+            },
+            {
+              "name": "Cheerleading 2",
+              "image": "images/products/h16-sports-signage/cheerleading__cheerleading-2.jpg?v=25"
+            },
+            {
+              "name": "Cheerleading 3",
+              "image": "images/products/h16-sports-signage/cheerleading__cheerleading-3.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Coach",
+          "image": "images/products/h16-sports-signage/coach__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/coach__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/coach__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Cross Country Running",
+          "image": "images/products/h16-sports-signage/cross-country-running__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/cross-country-running__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/cross-country-running__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Equestrian",
+          "image": "images/products/h16-sports-signage/equestrian__equestrian.jpg?v=25"
+        },
+        {
+          "name": "Field Hockey",
+          "image": "images/products/h16-sports-signage/field-hockey__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/field-hockey__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/field-hockey__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Motocross",
+          "image": "images/products/h16-sports-signage/motocross__motocross.jpg?v=25"
+        },
+        {
+          "name": "Brass",
+          "image": "images/products/h16-sports-signage/brass__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/brass__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/brass__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Color Guard",
+          "image": "images/products/h16-sports-signage/color-guard__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/color-guard__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/color-guard__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Drumline",
+          "image": "images/products/h16-sports-signage/drumline__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/drumline__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/drumline__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Marching Band",
+          "image": "images/products/h16-sports-signage/marching-band__landscape-1.jpg?v=25",
+          "types": [
+            {
+              "name": "Landscape 1",
+              "image": "images/products/h16-sports-signage/marching-band__landscape-1.jpg?v=25"
+            },
+            {
+              "name": "Landscape 2",
+              "image": "images/products/h16-sports-signage/marching-band__landscape-2.jpg?v=25"
+            },
+            {
+              "name": "Marching Band 1",
+              "image": "images/products/h16-sports-signage/marching-band__marching-band-1.jpg?v=25"
+            },
+            {
+              "name": "Marching Band 2",
+              "image": "images/products/h16-sports-signage/marching-band__marching-band-2.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Woodwinds",
+          "image": "images/products/h16-sports-signage/woodwinds__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/woodwinds__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/woodwinds__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Ballet",
+          "image": "images/products/h16-sports-signage/ballet__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/ballet__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/ballet__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Bowling",
+          "image": "images/products/h16-sports-signage/bowling__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/bowling__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/bowling__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Drill Dance",
+          "image": "images/products/h16-sports-signage/drill-dance__drill-dance.jpg?v=25"
+        },
+        {
+          "name": "Jiu Jitsu",
+          "image": "images/products/h16-sports-signage/jiu-jitsu__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/jiu-jitsu__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/jiu-jitsu__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Rugby",
+          "image": "images/products/h16-sports-signage/rugby__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/rugby__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/rugby__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Softball",
+          "image": "images/products/h16-sports-signage/softball__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/softball__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/softball__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Street Dance",
+          "image": "images/products/h16-sports-signage/street-dance__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/street-dance__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/street-dance__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Track and Field",
+          "image": "images/products/h16-sports-signage/track-and-field__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/track-and-field__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/track-and-field__male.jpg?v=25"
+            },
+            {
+              "name": "Female 1",
+              "image": "images/products/h16-sports-signage/track-and-field__female-1.jpg?v=25"
+            },
+            {
+              "name": "Female 2",
+              "image": "images/products/h16-sports-signage/track-and-field__female-2.jpg?v=25"
+            },
+            {
+              "name": "Female 3",
+              "image": "images/products/h16-sports-signage/track-and-field__female-3.jpg?v=25"
+            },
+            {
+              "name": "Male 1",
+              "image": "images/products/h16-sports-signage/track-and-field__male-1.jpg?v=25"
+            },
+            {
+              "name": "Male 2",
+              "image": "images/products/h16-sports-signage/track-and-field__male-2.jpg?v=25"
+            },
+            {
+              "name": "Male 3",
+              "image": "images/products/h16-sports-signage/track-and-field__male-3.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Water Polo",
+          "image": "images/products/h16-sports-signage/water-polo__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/water-polo__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/water-polo__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Badminton",
+          "image": "images/products/h16-sports-signage/badminton__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/badminton__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/badminton__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Barrel Racing",
+          "image": "images/products/h16-sports-signage/barrel-racing__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/barrel-racing__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/barrel-racing__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "BMX",
+          "image": "images/products/h16-sports-signage/bmx__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/bmx__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/bmx__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Car Racing",
+          "image": "images/products/h16-sports-signage/car-racing__landscape.jpg?v=25",
+          "types": [
+            {
+              "name": "Landscape",
+              "image": "images/products/h16-sports-signage/car-racing__landscape.jpg?v=25"
+            },
+            {
+              "name": "Portrait",
+              "image": "images/products/h16-sports-signage/car-racing__portrait.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Mountain Biking",
+          "image": "images/products/h16-sports-signage/mountain-biking__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/mountain-biking__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/mountain-biking__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Quad Racing",
+          "image": "images/products/h16-sports-signage/quad-racing__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/quad-racing__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/quad-racing__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Skateboarding",
+          "image": "images/products/h16-sports-signage/skateboarding__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/skateboarding__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/skateboarding__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Skiing",
+          "image": "images/products/h16-sports-signage/skiing__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/skiing__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/skiing__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Snowboarding",
+          "image": "images/products/h16-sports-signage/snowboarding__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/snowboarding__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/snowboarding__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Wrestler",
+          "image": "images/products/h16-sports-signage/wrestler__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/wrestler__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/wrestler__male.jpg?v=25"
+            }
+          ]
+        },
+        {
+          "name": "Wrestling",
+          "image": "images/products/h16-sports-signage/wrestling__female.jpg?v=25",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h16-sports-signage/wrestling__female.jpg?v=25"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h16-sports-signage/wrestling__male.jpg?v=25"
+            }
+          ]
         }
-      ]
+      ],
+      "typeLabel": "Design"
     },
     {
       "status": "Accepted",
