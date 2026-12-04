@@ -4,11 +4,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Red+Hat+Display:wght@300;400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css?v=12"><link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<style>
+.rvlogin{padding:0 1.6rem 4rem;width:100%;box-sizing:border-box}
+.rvlogin form{display:grid;gap:1.2rem}
+.rvalt{margin:.2rem 0 0}
+.rvalt .ulink{background:none;border:0;cursor:pointer;color:inherit}
+@media(max-width:600px){.rvlogin{margin:3.2rem auto}.rvlogin h1{font-size:2.6rem}}
+</style>
 </head><body class="rv">
-<header class="rvh"><img src="../images/logo-dark.svg" alt="Leite Melo Engravings"><span class="rvtag">Product Review</span><button class="ulink" id="logout" hidden>Log out</button></header>
+<header class="rvh"><img src="../images/logo-dark.svg" alt="Leite Melo Engravings"><span class="rvtag">Product Review</span><button class="ulink" id="logout" hidden>Lock</button></header>
 <main class="wrap">
-<section id="login" class="rvlogin" hidden><h1>Product Review</h1><p>Private area. Paste your GitHub fine-grained token (repos <b>leitemelo-products</b> and <b>leitemelo-site</b>, Contents: read &amp; write). It is stored only in this browser.</p>
-<form id="lf"><label>GitHub token<input id="tok" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required></label><button class="btn block" type="submit">Log in</button></form><p class="rvmsg" id="lmsg" role="alert"></p></section>
+<section id="login" class="rvlogin" hidden>
+<h1>Product Review</h1>
+<p>Private area. Type the review password to open this page. This browser keeps you signed in until you lock it.</p>
+<form id="pf"><label>Password<input id="pw" type="password" name="password" autocomplete="current-password" enterkeyhint="go" required></label><button class="btn block" type="submit" id="pbtn">Unlock</button></form>
+<p class="rvalt"><button class="ulink" type="button" id="showtok">Use a GitHub token instead</button></p>
+<form id="tf" hidden><label>GitHub token<input id="tok" type="password" autocomplete="off" spellcheck="false" required></label><button class="btn block" type="submit">Log in</button></form>
+<p class="rvmsg" id="lmsg" role="alert"></p>
+</section>
 <section id="app" hidden><div class="rvbar"><div class="chips" role="tablist" id="tabs"></div><p class="note" id="who"></p></div><div class="grid" id="list"></div></section>
 </main>
 <div class="toast" id="toast" role="status"></div>
@@ -16,17 +29,28 @@
 <script>
 const OWNER='tobotMelo',SITE='leitemelo-site',PRIV='leitemelo-products',PPATH='products.json',PUB='data/products.json',API='https://api.github.com',K='lm_review_token';
 const PUBF=['status','qa','priceConfirmed','hold','id','title','description','personalization','price','priceLabel','image','imageTag','method','availability','activeUntil','updated'];
+const UNLOCK_ITER=600000,UNLOCK_BLOB='WkdiuE+EdOUoHkLBiPwjjVaJQY/zxv7w/uwtmhcOD3CDf8jOaNT0g7dDUR0t21tlp5Kh+HDQZ7ydv9aKmTLT7lYdyoqmPa/MeMgynfr6n+Gyy6n/7+/YmhPXBmEVNTZjTBI0BdiXq8wJhn82gdzmIBSstONe8+yVVaSFbljJQs1S3Tvv9h3KSBs=';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let tok=localStorage.getItem(K),data=null,sha=null,tab='Pending',busy=false,rjId=null;
 const gh=(p,o={})=>fetch(API+p,{...o,cache:'no-store',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(o.body?{'Content-Type':'application/json'}:{})}});
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 const b64e=s=>{const b=new TextEncoder().encode(s);let r='';for(let i=0;i<b.length;i+=0x8000)r+=String.fromCharCode(...b.subarray(i,i+0x8000));return btoa(r)};
 const today=()=>new Date().toLocaleDateString('en-CA',{timeZone:'America/Chicago'});
+/* Packed as base64(salt 16 || iv 12 || ciphertext+tag). PBKDF2-SHA256, AES-256-GCM. */
+async function unlockWithPassword(password){
+  if(!crypto.subtle)throw new Error('no-subtle');
+  const raw=Uint8Array.from(atob(UNLOCK_BLOB),c=>c.charCodeAt(0));
+  const salt=raw.slice(0,16),iv=raw.slice(16,28),ct=raw.slice(28);
+  const mat=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:UNLOCK_ITER,hash:'SHA-256'},mat,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv},key,ct);
+  return new TextDecoder().decode(pt);
+}
 /* gate: reasons Accept is blocked (empty = ok). Same rules on the public site. */
 function gate(p){const r=[];if(String(p.qa||'').toLowerCase()!=='approved')r.push('QA not approved yet');if(p.priceConfirmed!==true)r.push('price not confirmed');if(p.hold)r.push('on hold');if(p.activeUntil&&today()>p.activeUntil)r.push('season ended '+p.activeUntil);return r}
 const publishable=p=>p.status==='Accepted'&&!gate(p).length&&p.price&&!/^tbd/i.test(String(p.price));
 function toast(m,err){const t=$('toast');t.textContent=m;t.className='toast on'+(err?' err':'');clearTimeout(t._t);t._t=setTimeout(()=>t.className='toast',5000)}
-function showLogin(msg){$('app').hidden=true;$('logout').hidden=true;$('login').hidden=false;$('lmsg').textContent=msg||''}
+function showLogin(msg){$('app').hidden=true;$('logout').hidden=true;$('login').hidden=false;$('lmsg').textContent=msg||'';setTimeout(()=>{if(!$('tf').hidden)$('tok').focus();else $('pw').focus()},50)}
 async function canPush(repo){const r=await gh(`/repos/${OWNER}/${repo}`);if(!r.ok)throw 'Token has no access to '+repo+' ('+r.status+').';const j=await r.json();if(!j.permissions||!j.permissions.push)throw 'Token lacks write access to '+repo+'.'}
 async function verify(){
   if(!tok)return showLogin();
@@ -64,8 +88,30 @@ async function act(id,status,note){if(busy)return;busy=true;document.body.classL
     catch(e){toast(`${status} saved privately, but the public site was NOT updated: ${e}. Try the action again.`,true)}
   }catch(e){toast(typeof e==='string'?e:'Network error, not saved.',true);await load().catch(()=>{})}
   busy=false;document.body.classList.remove('busy');render()}
-$('lf').onsubmit=e=>{e.preventDefault();tok=$('tok').value.trim();$('tok').value='';localStorage.setItem(K,tok);$('lmsg').textContent='Checking…';verify()};
-$('logout').onclick=()=>{localStorage.removeItem(K);tok=null;data=null;$('list').innerHTML='';showLogin('Logged out.')};
+$('pf').onsubmit=async e=>{
+  e.preventDefault();
+  const pw=$('pw').value,btn=$('pbtn');
+  if(!pw||btn.disabled)return;
+  $('lmsg').textContent='Checking…';
+  btn.disabled=true;
+  try{
+    if(!crypto.subtle){ $('tf').hidden=false; throw 'pw-unsupported'; }
+    tok=await unlockWithPassword(pw);
+  }catch(err){
+    $('lmsg').textContent=err==='pw-unsupported'||(err&&err.message==='no-subtle')
+      ?'This browser cannot unlock with a password. Use a GitHub token instead.'
+      :'Wrong password';
+    btn.disabled=false;
+    return;
+  }
+  $('pw').value='';
+  localStorage.setItem(K,tok);
+  await verify();
+  btn.disabled=false;
+};
+$('showtok').onclick=()=>{$('tf').hidden=false;$('tok').focus()};
+$('tf').onsubmit=e=>{e.preventDefault();tok=$('tok').value.trim();$('tok').value='';localStorage.setItem(K,tok);$('lmsg').textContent='Checking…';verify()};
+$('logout').onclick=()=>{localStorage.removeItem(K);tok=null;data=null;$('list').innerHTML='';showLogin('Locked.')};
 $('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;render()}};
 $('list').onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const id=b.closest('.card').dataset.id;
   if(b.dataset.a==='Rejected'){rjId=id;$('rjt').textContent='Reject: '+data.products.find(p=>p.id===id).title;$('rjn').value='';$('rj').classList.add('on');$('rj').setAttribute('aria-hidden','false');setTimeout(()=>$('rjn').focus(),50)}else act(id,b.dataset.a)};
