@@ -1190,6 +1190,95 @@
       "image": "images/products/p027-custom-family-cards.jpg?v=1",
       "method": "UV printing",
       "updated": "2026-12-03"
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "h14-educational-ornaments",
+      "title": "Educational Ornaments",
+      "description": "Engraved ornaments for teachers and school staff, with the role in the center and an optional name. Each design comes with or without the school icons around the edge. Shown painted; ours is natural wood. $35. Message us to order.",
+      "personalization": "Optional name; 16 roles (teacher, bus driver, coach, principal and more)",
+      "price": "$35",
+      "image": "images/products/h14-educational-ornaments/main.jpg",
+      "method": "Laser engraving",
+      "updated": "2026-12-04",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "Teacher",
+          "image": "images/products/h14-educational-ornaments/teacher.jpg"
+        },
+        {
+          "name": "Bus Driver",
+          "image": "images/products/h14-educational-ornaments/bus-driver.jpg"
+        },
+        {
+          "name": "Coach",
+          "image": "images/products/h14-educational-ornaments/coach.jpg"
+        },
+        {
+          "name": "Counselor",
+          "image": "images/products/h14-educational-ornaments/counselor.jpg"
+        },
+        {
+          "name": "Librarian",
+          "image": "images/products/h14-educational-ornaments/librarian.jpg"
+        },
+        {
+          "name": "Principal",
+          "image": "images/products/h14-educational-ornaments/principal.jpg"
+        },
+        {
+          "name": "Vice Principal",
+          "image": "images/products/h14-educational-ornaments/vice-principal.jpg"
+        },
+        {
+          "name": "Secretary",
+          "image": "images/products/h14-educational-ornaments/secretary.jpg"
+        },
+        {
+          "name": "Support Teacher",
+          "image": "images/products/h14-educational-ornaments/support-teacher.jpg"
+        },
+        {
+          "name": "Educator",
+          "image": "images/products/h14-educational-ornaments/educator.jpg"
+        },
+        {
+          "name": "Education Worker",
+          "image": "images/products/h14-educational-ornaments/education-worker.jpg"
+        },
+        {
+          "name": "Crossing Guard",
+          "image": "images/products/h14-educational-ornaments/crossing-guard.jpg"
+        },
+        {
+          "name": "Caretaker",
+          "image": "images/products/h14-educational-ornaments/caretaker.jpg"
+        },
+        {
+          "name": "Custodian",
+          "image": "images/products/h14-educational-ornaments/custodian.jpg"
+        },
+        {
+          "name": "Maintenance",
+          "image": "images/products/h14-educational-ornaments/maintenance.jpg"
+        },
+        {
+          "name": "Volunteer",
+          "image": "images/products/h14-educational-ornaments/volunteer.jpg"
+        }
+      ],
+      "styleLabel": "Style",
+      "styles": [
+        {
+          "name": "With icons (left)"
+        },
+        {
+          "name": "Without icons (right)"
+        }
+      ]
     }
   ]
 }
