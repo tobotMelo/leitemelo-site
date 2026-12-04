@@ -1495,6 +1495,56 @@
           "image": "images/products/h15-sports-stand-ups/hockey.jpg"
         }
       ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "h20-running-ornaments",
+      "title": "Running Ornaments",
+      "description": "Engraved running ornaments with a runner and a name across the middle. Four designs, male and female runners. Shown painted; ours is natural wood. $35. Message us to order.",
+      "personalization": "Name; 4 designs",
+      "price": "$35",
+      "image": "images/products/h20-running-ornaments/main.jpg",
+      "method": "Laser engraving",
+      "updated": "2026-12-04"
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "h21-dads-baseball-signage",
+      "title": "Dad's Baseball Sign",
+      "description": "Framed wood sign with a \"Dad\" message and up to 6 hanging bats, each engraved with a kid's name. The bats come in natural wood or color. $35. Message us to order.",
+      "personalization": "Dad name, message, 1-6 kid names on the bats",
+      "price": "$35",
+      "image": "images/products/h21-dads-baseball-signage/main.jpg",
+      "method": "Laser engraving",
+      "updated": "2026-12-04",
+      "variantLabel": "Bats",
+      "variants": [
+        {
+          "name": "Natural wood bats",
+          "image": "images/products/h21-dads-baseball-signage/main.jpg"
+        },
+        {
+          "name": "Color bats",
+          "image": "images/products/h21-dads-baseball-signage/color-bats.jpg"
+        }
+      ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "h22-he-has-risen-easter-sign",
+      "title": "He Is Risen Easter Sign",
+      "description": "Layered wood Easter sign with palm leaves, \"He Is Risen\" and a name on the banner. Comes with a small stand. Shown painted; ours is natural wood. $35. Message us to order.",
+      "personalization": "Name on the banner",
+      "price": "$35",
+      "image": "images/products/h22-he-has-risen-easter-sign/main.jpg",
+      "method": "Laser engraving",
+      "updated": "2026-12-04"
     }
   ]
 }
