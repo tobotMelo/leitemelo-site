@@ -9,12 +9,411 @@
       "priceConfirmed": true,
       "id": "h01-adorable-dog-ornaments",
       "title": "Adorable Dog Ornaments",
-      "description": "Choose from 100 breeds and add your pup's name to an engraved wood ornament. $35. Message us to order.",
+      "description": "An engraved ornament of your dog's breed, with an optional name. Pick your breed below. $35. Message us to order.",
       "personalization": "Pet name; choose from 100 breeds",
       "price": "$35",
-      "image": "images/products/h01-adorable-dog-ornaments.jpg",
+      "image": "images/products/h01-adorable-dog-ornaments/afghan-hound.jpg",
       "method": "Laser engraving",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "variantLabel": "Breed",
+      "variants": [
+        {
+          "name": "Afghan Hound",
+          "image": "images/products/h01-adorable-dog-ornaments/afghan-hound.jpg"
+        },
+        {
+          "name": "Airedale Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/airedale-terrier.jpg"
+        },
+        {
+          "name": "Akita Inu",
+          "image": "images/products/h01-adorable-dog-ornaments/akita-inu.jpg"
+        },
+        {
+          "name": "Alaskan Malamute",
+          "image": "images/products/h01-adorable-dog-ornaments/alaskan-malamute.jpg"
+        },
+        {
+          "name": "American Eskimo",
+          "image": "images/products/h01-adorable-dog-ornaments/american-eskimo.jpg"
+        },
+        {
+          "name": "American Foxhound",
+          "image": "images/products/h01-adorable-dog-ornaments/american-foxhound.jpg"
+        },
+        {
+          "name": "American Pitbull Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/american-pitbull-terrier.jpg"
+        },
+        {
+          "name": "Anatolian Shepherd",
+          "image": "images/products/h01-adorable-dog-ornaments/anatolian-shepherd.jpg"
+        },
+        {
+          "name": "Aussie Doodle",
+          "image": "images/products/h01-adorable-dog-ornaments/aussie-doodle.jpg"
+        },
+        {
+          "name": "Australian Doodle",
+          "image": "images/products/h01-adorable-dog-ornaments/australian-doodle.jpg"
+        },
+        {
+          "name": "Australian Labradoodle",
+          "image": "images/products/h01-adorable-dog-ornaments/australian-labradoodle.jpg"
+        },
+        {
+          "name": "Australian Shepherd",
+          "image": "images/products/h01-adorable-dog-ornaments/australian-shepherd.jpg"
+        },
+        {
+          "name": "Australian Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/australian-terrier.jpg"
+        },
+        {
+          "name": "Basenji",
+          "image": "images/products/h01-adorable-dog-ornaments/basenji.jpg"
+        },
+        {
+          "name": "Basset Hound",
+          "image": "images/products/h01-adorable-dog-ornaments/basset-hound.jpg"
+        },
+        {
+          "name": "Beagle",
+          "image": "images/products/h01-adorable-dog-ornaments/beagle.jpg"
+        },
+        {
+          "name": "Bearded Collie",
+          "image": "images/products/h01-adorable-dog-ornaments/bearded-collie.jpg"
+        },
+        {
+          "name": "Beauceron",
+          "image": "images/products/h01-adorable-dog-ornaments/beauceron.jpg"
+        },
+        {
+          "name": "Belgian Malinois",
+          "image": "images/products/h01-adorable-dog-ornaments/belgian-malinois.jpg"
+        },
+        {
+          "name": "Berger Picard",
+          "image": "images/products/h01-adorable-dog-ornaments/berger-picard.jpg"
+        },
+        {
+          "name": "Bernese Mountain Dog",
+          "image": "images/products/h01-adorable-dog-ornaments/bernese-mountain-dog.jpg"
+        },
+        {
+          "name": "Bichon Frise",
+          "image": "images/products/h01-adorable-dog-ornaments/bichon-frise.jpg"
+        },
+        {
+          "name": "Bloodhound",
+          "image": "images/products/h01-adorable-dog-ornaments/bloodhound.jpg"
+        },
+        {
+          "name": "Blue Lacy",
+          "image": "images/products/h01-adorable-dog-ornaments/blue-lacy.jpg"
+        },
+        {
+          "name": "Bluetick Coonhound",
+          "image": "images/products/h01-adorable-dog-ornaments/bluetick-coonhound.jpg"
+        },
+        {
+          "name": "Boerboel",
+          "image": "images/products/h01-adorable-dog-ornaments/boerboel.jpg"
+        },
+        {
+          "name": "Border Collie",
+          "image": "images/products/h01-adorable-dog-ornaments/border-collie.jpg"
+        },
+        {
+          "name": "Boston Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/boston-terrier.jpg"
+        },
+        {
+          "name": "Bouvier Des Flandres",
+          "image": "images/products/h01-adorable-dog-ornaments/bouvier-des-flandres.jpg"
+        },
+        {
+          "name": "Boxer",
+          "image": "images/products/h01-adorable-dog-ornaments/boxer.jpg"
+        },
+        {
+          "name": "Brahma Bully",
+          "image": "images/products/h01-adorable-dog-ornaments/brahma-bully.jpg"
+        },
+        {
+          "name": "Brittany",
+          "image": "images/products/h01-adorable-dog-ornaments/brittany.jpg"
+        },
+        {
+          "name": "Bull Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/bull-terrier.jpg"
+        },
+        {
+          "name": "Bulldog",
+          "image": "images/products/h01-adorable-dog-ornaments/bulldog.jpg"
+        },
+        {
+          "name": "Cane Corso",
+          "image": "images/products/h01-adorable-dog-ornaments/cane-corso.jpg"
+        },
+        {
+          "name": "Cattle Dog",
+          "image": "images/products/h01-adorable-dog-ornaments/cattle-dog.jpg"
+        },
+        {
+          "name": "Cavalier King Charles Spaniel",
+          "image": "images/products/h01-adorable-dog-ornaments/cavalier-king-charles-spaniel.jpg"
+        },
+        {
+          "name": "Chesapeake Bay Retriever",
+          "image": "images/products/h01-adorable-dog-ornaments/chesapeake-bay-retriever.jpg"
+        },
+        {
+          "name": "Chihuahua",
+          "image": "images/products/h01-adorable-dog-ornaments/chihuahua.jpg"
+        },
+        {
+          "name": "Chinese Crested",
+          "image": "images/products/h01-adorable-dog-ornaments/chinese-crested.jpg"
+        },
+        {
+          "name": "Chow Chow",
+          "image": "images/products/h01-adorable-dog-ornaments/chow-chow.jpg"
+        },
+        {
+          "name": "Cockapoo",
+          "image": "images/products/h01-adorable-dog-ornaments/cockapoo.jpg"
+        },
+        {
+          "name": "Cocker Spaniel",
+          "image": "images/products/h01-adorable-dog-ornaments/cocker-spaniel.jpg"
+        },
+        {
+          "name": "Collie",
+          "image": "images/products/h01-adorable-dog-ornaments/collie.jpg"
+        },
+        {
+          "name": "Coonhound",
+          "image": "images/products/h01-adorable-dog-ornaments/coonhound.jpg"
+        },
+        {
+          "name": "Dachshund",
+          "image": "images/products/h01-adorable-dog-ornaments/dachshund.jpg"
+        },
+        {
+          "name": "Dalmatian",
+          "image": "images/products/h01-adorable-dog-ornaments/dalmatian.jpg"
+        },
+        {
+          "name": "Deer Head Chihuahua",
+          "image": "images/products/h01-adorable-dog-ornaments/deer-head-chihuahua.jpg"
+        },
+        {
+          "name": "Doberman Pinscher",
+          "image": "images/products/h01-adorable-dog-ornaments/doberman-pinscher.jpg"
+        },
+        {
+          "name": "Dogo Argentino",
+          "image": "images/products/h01-adorable-dog-ornaments/dogo-argentino.jpg"
+        },
+        {
+          "name": "English Mastiff",
+          "image": "images/products/h01-adorable-dog-ornaments/english-mastiff.jpg"
+        },
+        {
+          "name": "English Springer Spaniel",
+          "image": "images/products/h01-adorable-dog-ornaments/english-springer-spaniel.jpg"
+        },
+        {
+          "name": "French Bulldog",
+          "image": "images/products/h01-adorable-dog-ornaments/french-bulldog.jpg"
+        },
+        {
+          "name": "French Mastiff",
+          "image": "images/products/h01-adorable-dog-ornaments/french-mastiff.jpg"
+        },
+        {
+          "name": "German Shepherd",
+          "image": "images/products/h01-adorable-dog-ornaments/german-shepherd.jpg"
+        },
+        {
+          "name": "German Shorthaired Pointer",
+          "image": "images/products/h01-adorable-dog-ornaments/german-shorthaired-pointer.jpg"
+        },
+        {
+          "name": "Golden Retriever",
+          "image": "images/products/h01-adorable-dog-ornaments/golden-retriever.jpg"
+        },
+        {
+          "name": "Goldendoodle",
+          "image": "images/products/h01-adorable-dog-ornaments/goldendoodle.jpg"
+        },
+        {
+          "name": "Great Dane",
+          "image": "images/products/h01-adorable-dog-ornaments/great-dane.jpg"
+        },
+        {
+          "name": "Great Pyrenees",
+          "image": "images/products/h01-adorable-dog-ornaments/great-pyrenees.jpg"
+        },
+        {
+          "name": "Havanese",
+          "image": "images/products/h01-adorable-dog-ornaments/havanese.jpg"
+        },
+        {
+          "name": "Husky",
+          "image": "images/products/h01-adorable-dog-ornaments/husky.jpg"
+        },
+        {
+          "name": "Irish Water Spaniel",
+          "image": "images/products/h01-adorable-dog-ornaments/irish-water-spaniel.jpg"
+        },
+        {
+          "name": "Italian Greyhound",
+          "image": "images/products/h01-adorable-dog-ornaments/italian-greyhound.jpg"
+        },
+        {
+          "name": "Jack Russel",
+          "image": "images/products/h01-adorable-dog-ornaments/jack-russel.jpg"
+        },
+        {
+          "name": "Labrador Retriever",
+          "image": "images/products/h01-adorable-dog-ornaments/labrador-retriever.jpg"
+        },
+        {
+          "name": "Maltese",
+          "image": "images/products/h01-adorable-dog-ornaments/maltese.jpg"
+        },
+        {
+          "name": "Maltipoo",
+          "image": "images/products/h01-adorable-dog-ornaments/maltipoo.jpg"
+        },
+        {
+          "name": "Mastiff",
+          "image": "images/products/h01-adorable-dog-ornaments/mastiff.jpg"
+        },
+        {
+          "name": "Mexican Hairless Dog",
+          "image": "images/products/h01-adorable-dog-ornaments/mexican-hairless-dog.jpg"
+        },
+        {
+          "name": "Miniature American Shepherd",
+          "image": "images/products/h01-adorable-dog-ornaments/miniature-american-shepherd.jpg"
+        },
+        {
+          "name": "Miniature Pinscher",
+          "image": "images/products/h01-adorable-dog-ornaments/miniature-pinscher.jpg"
+        },
+        {
+          "name": "Newfoundland",
+          "image": "images/products/h01-adorable-dog-ornaments/newfoundland.jpg"
+        },
+        {
+          "name": "Norwegian Elkhound",
+          "image": "images/products/h01-adorable-dog-ornaments/norwegian-elkhound.jpg"
+        },
+        {
+          "name": "Old English Sheepdog",
+          "image": "images/products/h01-adorable-dog-ornaments/old-english-sheepdog.jpg"
+        },
+        {
+          "name": "Papillon",
+          "image": "images/products/h01-adorable-dog-ornaments/papillon.jpg"
+        },
+        {
+          "name": "Pembroke Welsh Corgi",
+          "image": "images/products/h01-adorable-dog-ornaments/pembroke-welsh-corgi.jpg"
+        },
+        {
+          "name": "Pitbull (American Bully)",
+          "image": "images/products/h01-adorable-dog-ornaments/pitbull-american-bully.jpg"
+        },
+        {
+          "name": "Pomeranian",
+          "image": "images/products/h01-adorable-dog-ornaments/pomeranian.jpg"
+        },
+        {
+          "name": "Poodle",
+          "image": "images/products/h01-adorable-dog-ornaments/poodle.jpg"
+        },
+        {
+          "name": "Pug",
+          "image": "images/products/h01-adorable-dog-ornaments/pug.jpg"
+        },
+        {
+          "name": "Puggle",
+          "image": "images/products/h01-adorable-dog-ornaments/puggle.jpg"
+        },
+        {
+          "name": "Rhodesian Ridgeback",
+          "image": "images/products/h01-adorable-dog-ornaments/rhodesian-ridgeback.jpg"
+        },
+        {
+          "name": "Rottweiler",
+          "image": "images/products/h01-adorable-dog-ornaments/rottweiler.jpg"
+        },
+        {
+          "name": "Samoyed",
+          "image": "images/products/h01-adorable-dog-ornaments/samoyed.jpg"
+        },
+        {
+          "name": "Schnauzer",
+          "image": "images/products/h01-adorable-dog-ornaments/schnauzer.jpg"
+        },
+        {
+          "name": "Schnauzer Doodle",
+          "image": "images/products/h01-adorable-dog-ornaments/schnauzer-doodle.jpg"
+        },
+        {
+          "name": "Scottish Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/scottish-terrier.jpg"
+        },
+        {
+          "name": "Shetland Sheepdog",
+          "image": "images/products/h01-adorable-dog-ornaments/shetland-sheepdog.jpg"
+        },
+        {
+          "name": "Shiba Inu",
+          "image": "images/products/h01-adorable-dog-ornaments/shiba-inu.jpg"
+        },
+        {
+          "name": "Shih Tzu",
+          "image": "images/products/h01-adorable-dog-ornaments/shih-tzu.jpg"
+        },
+        {
+          "name": "Soft Coated Wheaten Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/soft-coated-wheaten-terrier.jpg"
+        },
+        {
+          "name": "St Bernard",
+          "image": "images/products/h01-adorable-dog-ornaments/st-bernard.jpg"
+        },
+        {
+          "name": "Staffordshire Bull Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/staffordshire-bull-terrier.jpg"
+        },
+        {
+          "name": "Vizsla",
+          "image": "images/products/h01-adorable-dog-ornaments/vizsla.jpg"
+        },
+        {
+          "name": "Weimaraner",
+          "image": "images/products/h01-adorable-dog-ornaments/weimaraner.jpg"
+        },
+        {
+          "name": "West Highland Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/west-highland-terrier.jpg"
+        },
+        {
+          "name": "Wirehaired Pointing Griffon",
+          "image": "images/products/h01-adorable-dog-ornaments/wirehaired-pointing-griffon.jpg"
+        },
+        {
+          "name": "Yorkshire Terrier",
+          "image": "images/products/h01-adorable-dog-ornaments/yorkshire-terrier.jpg"
+        }
+      ]
     },
     {
       "status": "Accepted",
