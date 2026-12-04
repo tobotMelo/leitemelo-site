@@ -1363,6 +1363,102 @@
           "image": "images/products/h18-military-signage/squad-black-flag.jpg"
         }
       ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "h16-sports-signage",
+      "title": "Sports Signage",
+      "description": "Layered wood signs with a player from their sport, personalized with your player's name and number. Pick the sport below. We can't reproduce pro or college team logos or names. Shown in black; we can make it in natural wood. $35. Message us to order.",
+      "personalization": "Name and number; 13 sports",
+      "price": "$35",
+      "image": "images/products/h16-sports-signage/main.jpg",
+      "method": "Laser engraving",
+      "updated": "2026-12-04",
+      "variantLabel": "Sport",
+      "variants": [
+        {
+          "name": "Baseball",
+          "image": "images/products/h16-sports-signage/baseball.jpg"
+        },
+        {
+          "name": "Basketball",
+          "image": "images/products/h16-sports-signage/basketball.jpg"
+        },
+        {
+          "name": "Football",
+          "image": "images/products/h16-sports-signage/football.jpg"
+        },
+        {
+          "name": "Soccer",
+          "image": "images/products/h16-sports-signage/soccer.jpg"
+        },
+        {
+          "name": "Hockey",
+          "image": "images/products/h16-sports-signage/hockey.jpg"
+        },
+        {
+          "name": "Volleyball",
+          "image": "images/products/h16-sports-signage/volleyball.jpg"
+        },
+        {
+          "name": "Golf",
+          "image": "images/products/h16-sports-signage/golf.jpg"
+        },
+        {
+          "name": "Tennis",
+          "image": "images/products/h16-sports-signage/tennis.jpg"
+        },
+        {
+          "name": "Lacrosse",
+          "image": "images/products/h16-sports-signage/lacrosse.jpg"
+        },
+        {
+          "name": "Swimming",
+          "image": "images/products/h16-sports-signage/swimming.jpg"
+        },
+        {
+          "name": "Gymnastics",
+          "image": "images/products/h16-sports-signage/gymnastics.jpg"
+        },
+        {
+          "name": "Boxing",
+          "image": "images/products/h16-sports-signage/boxing.jpg"
+        },
+        {
+          "name": "Martial Arts",
+          "image": "images/products/h16-sports-signage/martial-arts.jpg"
+        }
+      ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
+      "id": "h19-stadium-field-football-sign",
+      "title": "Stadium Field Football Sign",
+      "description": "Layered wood sign shaped like a football field, with a player and a message like \"To coach is to touch a life forever.\" Add names if you like. Shown painted; ours is natural wood. $35. Message us to order.",
+      "personalization": "Player name and number, team name, message; wood or green field",
+      "price": "$35",
+      "image": "images/products/h19-stadium-field-football-sign/main.jpg",
+      "method": "Laser engraving",
+      "updated": "2026-12-04",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "Coach Thank You",
+          "image": "images/products/h19-stadium-field-football-sign/main.jpg"
+        },
+        {
+          "name": "One Team, One Heartbeat",
+          "image": "images/products/h19-stadium-field-football-sign/wood-field.jpg"
+        },
+        {
+          "name": "Leave It All on the Field (green)",
+          "image": "images/products/h19-stadium-field-football-sign/green-field.jpg"
+        }
+      ]
     }
   ]
 }
