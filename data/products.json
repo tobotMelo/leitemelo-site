@@ -502,10 +502,10 @@
       "styleLabel": "Style",
       "styles": [
         {
-          "name": "Custom texts (left)"
+          "name": "Texts (left)"
         },
         {
-          "name": "No custom texts (right)"
+          "name": "No texts (right)"
         }
       ]
     },
