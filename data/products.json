@@ -1893,62 +1893,62 @@
       "description": "Layered wood signs with a player from their sport, personalized with your player's name and number. Pick the sport below. We can't reproduce pro or college team logos or names. Shown in black; we can make it in natural wood. $35. Message us to order.",
       "personalization": "Name and number; 13 sports",
       "price": "$35",
-      "image": "images/products/h16-sports-signage/main.jpg",
+      "image": "images/products/h16-sports-signage/main.jpg?v=23",
       "method": "Laser engraving",
       "updated": "2026-12-04",
       "variantLabel": "Sport",
       "variants": [
         {
           "name": "Baseball",
-          "image": "images/products/h16-sports-signage/baseball.jpg"
+          "image": "images/products/h16-sports-signage/baseball.jpg?v=23"
         },
         {
           "name": "Basketball",
-          "image": "images/products/h16-sports-signage/basketball.jpg"
+          "image": "images/products/h16-sports-signage/basketball.jpg?v=23"
         },
         {
           "name": "Football",
-          "image": "images/products/h16-sports-signage/football.jpg"
+          "image": "images/products/h16-sports-signage/football.jpg?v=23"
         },
         {
           "name": "Soccer",
-          "image": "images/products/h16-sports-signage/soccer.jpg"
+          "image": "images/products/h16-sports-signage/soccer.jpg?v=23"
         },
         {
           "name": "Hockey",
-          "image": "images/products/h16-sports-signage/hockey.jpg"
+          "image": "images/products/h16-sports-signage/hockey.jpg?v=23"
         },
         {
           "name": "Volleyball",
-          "image": "images/products/h16-sports-signage/volleyball.jpg"
+          "image": "images/products/h16-sports-signage/volleyball.jpg?v=23"
         },
         {
           "name": "Golf",
-          "image": "images/products/h16-sports-signage/golf.jpg"
+          "image": "images/products/h16-sports-signage/golf.jpg?v=23"
         },
         {
           "name": "Tennis",
-          "image": "images/products/h16-sports-signage/tennis.jpg"
+          "image": "images/products/h16-sports-signage/tennis.jpg?v=23"
         },
         {
           "name": "Lacrosse",
-          "image": "images/products/h16-sports-signage/lacrosse.jpg"
+          "image": "images/products/h16-sports-signage/lacrosse.jpg?v=23"
         },
         {
           "name": "Swimming",
-          "image": "images/products/h16-sports-signage/swimming.jpg"
+          "image": "images/products/h16-sports-signage/swimming.jpg?v=23"
         },
         {
           "name": "Gymnastics",
-          "image": "images/products/h16-sports-signage/gymnastics.jpg"
+          "image": "images/products/h16-sports-signage/gymnastics.jpg?v=23"
         },
         {
           "name": "Boxing",
-          "image": "images/products/h16-sports-signage/boxing.jpg"
+          "image": "images/products/h16-sports-signage/boxing.jpg?v=23"
         },
         {
           "name": "Martial Arts",
-          "image": "images/products/h16-sports-signage/martial-arts.jpg"
+          "image": "images/products/h16-sports-signage/martial-arts.jpg?v=23"
         }
       ]
     },
