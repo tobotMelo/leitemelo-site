@@ -1562,29 +1562,98 @@
       "variants": [
         {
           "name": "Soccer",
-          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/soccer.jpg"
+          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/soccer.jpg",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/soccer-female.jpg?v=28"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/soccer-male.jpg?v=28"
+            }
+          ]
         },
         {
           "name": "Cheer",
-          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/cheer.jpg"
+          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/cheer.jpg",
+          "types": [
+            {
+              "name": "Female Version 1",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/cheer-female-1.jpg?v=28"
+            },
+            {
+              "name": "Female Version 2",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/cheer-female-2.jpg?v=28"
+            },
+            {
+              "name": "Female Version 3",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/cheer-female-3.jpg?v=28"
+            },
+            {
+              "name": "Male Version",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/cheer-male.jpg?v=28"
+            }
+          ]
         },
         {
           "name": "Baseball",
-          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/baseball.jpg"
+          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/baseball.jpg",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/baseball-female.jpg?v=28"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/baseball-male.jpg?v=28"
+            }
+          ]
         },
         {
           "name": "Football",
-          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/football.jpg"
+          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/football.jpg",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/football-female.jpg?v=28"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/football-male.jpg?v=28"
+            }
+          ]
         },
         {
           "name": "Golf",
-          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/golf.jpg"
+          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/golf.jpg",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/golf-female.jpg?v=28"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/golf-male.jpg?v=28"
+            }
+          ]
         },
         {
           "name": "Volleyball",
-          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/volleyball.jpg"
+          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/volleyball.jpg",
+          "types": [
+            {
+              "name": "Female",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/volleyball-female.jpg?v=28"
+            },
+            {
+              "name": "Male",
+              "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/volleyball-male.jpg?v=28"
+            }
+          ]
         }
-      ]
+      ],
+      "typeLabel": "Type"
     },
     {
       "status": "Accepted",
