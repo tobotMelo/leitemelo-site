@@ -3,7 +3,7 @@
 <title>Product Review · LeiteMelo (internal)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Red+Hat+Display:wght@300;400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=12"><link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<link rel="stylesheet" href="../styles.css?v=13"><link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
 <style>
 .rvlogin{padding:0 1.6rem 4rem;width:100%;box-sizing:border-box}
 .rvlogin form{display:grid;gap:1.2rem}
@@ -28,7 +28,7 @@
 <div class="sheet" id="rj" aria-hidden="true" role="dialog" aria-modal="true"><div class="sheetin"><button class="sclose" id="rjx" aria-label="Close">&times;</button><h3 id="rjt">Reject</h3><label>Note (optional)<textarea id="rjn" rows="3" placeholder="Why? e.g. too close to existing item, price too low…"></textarea></label><button class="btn block" id="rjok">Reject product</button></div></div>
 <script>
 const OWNER='tobotMelo',SITE='leitemelo-site',PRIV='leitemelo-products',PPATH='products.json',PUB='data/products.json',API='https://api.github.com',K='lm_review_token';
-const PUBF=['status','qa','priceConfirmed','hold','id','title','description','personalization','price','priceLabel','image','imageTag','method','availability','activeUntil','updated'];
+const PUBF=['status','qa','priceConfirmed','hold','id','title','description','personalization','price','priceLabel','image','imageTag','method','availability','activeUntil','updated','variantLabel','variants'];
 const UNLOCK_ITER=600000,UNLOCK_BLOB='WkdiuE+EdOUoHkLBiPwjjVaJQY/zxv7w/uwtmhcOD3CDf8jOaNT0g7dDUR0t21tlp5Kh+HDQZ7ydv9aKmTLT7lYdyoqmPa/MeMgynfr6n+Gyy6n/7+/YmhPXBmEVNTZjTBI0BdiXq8wJhn82gdzmIBSstONe8+yVVaSFbljJQs1S3Tvv9h3KSBs=';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let tok=localStorage.getItem(K),data=null,sha=null,tab='Pending',busy=false,rjId=null;
@@ -45,6 +45,35 @@ async function unlockWithPassword(password){
   const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:UNLOCK_ITER,hash:'SHA-256'},mat,{name:'AES-GCM',length:256},false,['decrypt']);
   const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv},key,ct);
   return new TextDecoder().decode(pt);
+}
+const VPRE='../';
+/* Product variants (e.g. State, Breed). Generic: reads p.variantLabel + p.variants[{name,image}] from the product JSON.
+   The card's own "image" is the default view: the first select option ("Choose a <label>") shows it, and picking a
+   variant swaps the photo and shows the variant name as a caption on the photo. Image paths are relative to the site
+   root; pages in a subfolder set VPRE='../'. */
+const variantsOf=p=>(p&&Array.isArray(p.variants)?p.variants.filter(v=>v&&v.name&&v.image):[]);
+const vsrc=u=>(typeof VPRE!=='undefined'?VPRE:'')+u;
+const vLabel=p=>p.variantLabel||'option';
+function variantPicker(p){const vs=variantsOf(p);if(!vs.length)return '';
+  const label=vLabel(p);
+  return `<label class="vpick"><span class="vpick-l">${esc(label)}</span><select class="vsel" aria-label="${esc(label)}"><option value="">Choose a ${esc(label.toLowerCase())}</option>${vs.map((v,i)=>`<option value="${i}">${esc(v.name)}</option>`).join('')}</select></label>`}
+function applyVariant(card,p,v){if(!card||!p)return;
+  const img=card.querySelector('[data-role="img"]');
+  const h3=card.querySelector('h3');
+  if(img){img.src=vsrc(v?v.image:p.image);img.alt=v?`${p.title}, ${v.name}`:p.title}
+  card.querySelectorAll('.vcap').forEach(c=>c.remove());
+  const media=card.querySelector('.media');
+  if(v&&media){const cap=document.createElement('span');cap.className='tag vcap';cap.textContent=v.name;media.appendChild(cap)}
+  card.querySelectorAll('.msgbtn[data-title]').forEach(b=>{b.dataset.t=`Hi LeiteMelo! I'd like to order: ${b.dataset.title}${v?` (${vLabel(p)}: ${v.name})`:''}.\nQuantity: 1\nPersonalization: `})}
+function initVariants(root,products){if(!root)return;
+  root.querySelectorAll('.card').forEach(card=>{
+    const sel=card.querySelector('.vsel');if(!sel)return;
+    const p=(products||[]).find(x=>String(x.id)===String(card.dataset.id));
+    if(!p||!variantsOf(p).length)return;
+    card._p=p;applyVariant(card,p,sel.value===''?null:variantsOf(p)[+sel.value])});
+  if(root._vbound)return;root._vbound=true;
+  root.addEventListener('change',ev=>{const sel=ev.target.closest&&ev.target.closest('.vsel');if(!sel)return;
+    const card=sel.closest('.card');if(card&&card._p)applyVariant(card,card._p,sel.value===''?null:variantsOf(card._p)[+sel.value])});
 }
 /* gate: reasons Accept is blocked (empty = ok). Same rules on the public site. */
 function gate(p){const r=[];if(String(p.qa||'').toLowerCase()!=='approved')r.push('QA not approved yet');if(p.priceConfirmed!==true)r.push('price not confirmed');if(p.hold)r.push('on hold');if(p.activeUntil&&today()>p.activeUntil)r.push('season ended '+p.activeUntil);return r}
@@ -66,8 +95,8 @@ async function load(){const f=await getFile(PRIV,PPATH);if(!f.json)throw 'produc
 async function publish(msg){const pub={version:2,updated:today(),note:'Public, auto-generated by /review/. Only publishable items.',products:data.products.filter(publishable).map(p=>Object.fromEntries(PUBF.filter(k=>p[k]!==undefined&&p[k]!==''&&p[k]!==false).map(k=>[k,p[k]])))};
   for(let a=0;a<2;a++){const f=await getFile(SITE,PUB);const r=await putFile(SITE,PUB,pub,f.sha,'Publish: '+msg);if(r.ok)return pub.products.length;if(a===0&&(r.status===409||r.status===422))continue;throw 'Public site update failed ('+r.status+').'}}
 function card(p){const st=p.status||'Pending',qa=(p.qa||'pending').toLowerCase(),why=gate(p),ok=!why.length;
-return `<article class="card rvcard${p.hold?' held':''}" data-id="${esc(p.id)}"><div class="media"><img src="../${esc(p.image)}" alt="${esc(p.title)}" loading="lazy"><span class="tag st-${st.toLowerCase()}">${esc(st)}</span><span class="tag qa qa-${esc(qa)}">QA: ${esc(qa)}</span>${p.hold?'<span class="tag hold">Hold</span>':''}${p.imageTag?`<span class="tag ph">${esc(p.imageTag)}</span>`:''}</div>
-<p class="vendor">${esc(p.method||'')}${p.machine?' · '+esc(p.machine):''}</p><h3>${esc(p.title)}</h3><p class="rvdesc">${esc(p.description)}</p>
+return `<article class="card rvcard${p.hold?' held':''}" data-id="${esc(p.id)}"><div class="media"><img src="../${esc(p.image)}" alt="${esc(p.title)}" loading="lazy" data-role="img"><span class="tag st-${st.toLowerCase()}">${esc(st)}</span><span class="tag qa qa-${esc(qa)}">QA: ${esc(qa)}</span>${p.hold?'<span class="tag hold">Hold</span>':''}${p.imageTag?`<span class="tag ph">${esc(p.imageTag)}</span>`:''}</div>
+<p class="vendor">${esc(p.method||'')}${p.machine?' · '+esc(p.machine):''}</p><h3>${esc(p.title)}</h3>${variantPicker(p)}<p class="rvdesc">${esc(p.description)}</p>
 <p class="mat"><b>Personalization:</b> ${esc(p.personalization)}</p>
 ${p.priceLabel?`<p class="plabel">${esc(p.priceLabel)}</p>`:''}<p class="price">${p.priceConfirmed===true&&p.price&&p.price!=='TBD'?esc(p.price):'Price TBD'}</p>${p.researchRange?`<p class="rvrange">Research range, not your price: ${esc(p.researchRange)}</p>`:''}
 ${p.availability?`<p class="avail">${esc(p.availability)}</p>`:''}${p.activeUntil?`<p class="rvnote">Seasonal: shown until ${esc(p.activeUntil)}</p>`:''}
@@ -75,7 +104,7 @@ ${p.hold?`<p class="rvnote holdr">Hold: ${esc(p.holdReason||'')}</p>`:''}${p.not
 <div class="rvact"><button class="btn sm acc" data-a="Accepted" ${st==='Accepted'||!ok?'disabled':''} ${!ok?`title="Can't accept: ${esc(why.join(', '))}"`:''}>Accept</button><button class="pbtn rej" data-a="Rejected" ${st==='Rejected'?'disabled':''}>Reject</button>${!ok&&st!=='Accepted'?`<p class="rvwhy">Accept locked: ${esc(why.join(', '))}.</p>`:''}${st!=='Pending'?'<button class="ulink rst" data-a="Pending">Reset to pending</button>':''}</div></article>`}
 function render(){const ps=data.products,c=s=>ps.filter(p=>s==='All'||p.status===s).length;
   $('tabs').innerHTML=['All','Pending','Accepted','Rejected'].map(s=>`<button class="chip${s===tab?' on':''}" data-t="${s}">${s} (${c(s)})</button>`).join('');
-  const l=ps.filter(p=>tab==='All'||p.status===tab);$('list').innerHTML=l.length?l.map(card).join(''):'<p class="note">Nothing here.</p>'}
+  const l=ps.filter(p=>tab==='All'||p.status===tab);$('list').innerHTML=l.length?l.map(card).join(''):'<p class="note">Nothing here.</p>';initVariants($('list'),ps)}
 async function act(id,status,note){if(busy)return;busy=true;document.body.classList.add('busy');let title='';
   try{let saved=false;for(let a=0;a<2&&!saved;a++){const p=data.products.find(x=>x.id===id);if(!p)throw 'Product not found.';title=p.title;
       if(status==='Accepted'&&gate(p).length)throw 'Accept blocked: '+gate(p).join(', ')+'.';

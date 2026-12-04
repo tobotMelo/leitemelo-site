@@ -225,3 +225,8 @@ button.ico{background:none;border:0;cursor:pointer;padding:0;color:inherit}
 .rvrange{font-size:1.2rem;color:var(--mut);margin:-.6rem 0 .8rem;font-style:italic}
 .avail{font-size:1.2rem;font-weight:500;color:#7a5a00;background:#fff8e6;padding:.5rem .8rem;margin:0 0 1rem;display:inline-block}
 .plabel{font-size:1.05rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:.2rem 0 0}
+/* product variants: dropdown (State, Breed, ...) + caption on the photo */
+.vpick{display:grid;gap:.3rem;margin:.6rem 0 .2rem}.vpick-l{font-size:1.05rem;font-weight:500;text-transform:uppercase;letter-spacing:.14em;color:var(--mut)}
+.vpick select{min-height:4.2rem;font-size:1.5rem;padding:.8rem 3.4rem .8rem 1.1rem;background-position:right 1.1rem center}
+.tag.vcap{left:auto;right:.8rem;top:.8rem;bottom:auto;background:#fff;color:var(--ink);text-transform:none;letter-spacing:.02em;font-size:1.15rem}
+.rvcard .tag.vcap{left:auto;right:.8rem;top:auto;bottom:.8rem}

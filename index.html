@@ -4,7 +4,7 @@
 <link rel="canonical" href="https://lmengravings.com/"><meta property="og:url" content="https://lmengravings.com/"><meta property="og:title" content="LeiteMelo | Personalized Engraved Gifts"><meta property="og:image" content="https://lmengravings.com/images/h-gift.jpg"><meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Red+Hat+Display:wght@300;400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=12"><link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="stylesheet" href="styles.css?v=13"><link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 </head><body>
 <!-- NOTE: All photos in /images are DEMO STOCK images (Unsplash License / Wikimedia Commons CC0, CC BY, CC BY-SA; see images/CREDITS.txt). Replace with real product photos before launch. -->
 <header class="hdr" id="hdr">
@@ -118,7 +118,35 @@ addEventListener('keydown',e=>{if(e.key==='Escape')closeCh()});
 /* accepted products from data/products.json */
 (async()=>{try{const r=await fetch('data/products.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const d=await r.json();const ps=(d.products||[]).filter(p=>{const td=new Date().toLocaleDateString('en-CA',{timeZone:'America/Chicago'});return (p.status==='Accepted'&&String(p.qa||'').toLowerCase()==='approved'&&p.priceConfirmed===true&&p.price&&!/^tbd/i.test(String(p.price).trim())&&!p.hold&&!(p.activeUntil&&td>p.activeUntil))});if(!ps.length)return;
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-$('coll').innerHTML=ps.map(p=>`<article class="card"><div class="media"><img src="${e(p.image)}" alt="${e(p.title)}" loading="lazy">${p.imageTag?`<span class="tag ph">${e(p.imageTag)}</span>`:''}</div><p class="vendor">${e(p.method||'Personalized')}</p><h3>${e(p.title)}</h3><p class="rvdesc">${e(p.description)}</p><p class="mat">Personalize: ${e(p.personalization)}</p>${p.priceLabel?`<p class="plabel">${e(p.priceLabel)}</p>`:''}<p class="price">${e(p.price)}</p>${p.availability?`<p class="avail">${e(p.availability)}</p>`:''}<button class="pbtn msgbtn" data-t="${e(`Hi LeiteMelo! I'd like to order: ${p.title}.\nQuantity: 1\nPersonalization: `)}">Personalize &amp; order</button></article>`).join('');
+/* Product variants (e.g. State, Breed). Generic: reads p.variantLabel + p.variants[{name,image}] from the product JSON.
+   The card's own "image" is the default view: the first select option ("Choose a <label>") shows it, and picking a
+   variant swaps the photo and shows the variant name as a caption on the photo. Image paths are relative to the site
+   root; pages in a subfolder set VPRE='../'. */
+const variantsOf=p=>(p&&Array.isArray(p.variants)?p.variants.filter(v=>v&&v.name&&v.image):[]);
+const vsrc=u=>(typeof VPRE!=='undefined'?VPRE:'')+u;
+const vLabel=p=>p.variantLabel||'option';
+function variantPicker(p){const vs=variantsOf(p);if(!vs.length)return '';
+  const label=vLabel(p);
+  return `<label class="vpick"><span class="vpick-l">${e(label)}</span><select class="vsel" aria-label="${e(label)}"><option value="">Choose a ${e(label.toLowerCase())}</option>${vs.map((v,i)=>`<option value="${i}">${e(v.name)}</option>`).join('')}</select></label>`}
+function applyVariant(card,p,v){if(!card||!p)return;
+  const img=card.querySelector('[data-role="img"]');
+  const h3=card.querySelector('h3');
+  if(img){img.src=vsrc(v?v.image:p.image);img.alt=v?`${p.title}, ${v.name}`:p.title}
+  card.querySelectorAll('.vcap').forEach(c=>c.remove());
+  const media=card.querySelector('.media');
+  if(v&&media){const cap=document.createElement('span');cap.className='tag vcap';cap.textContent=v.name;media.appendChild(cap)}
+  card.querySelectorAll('.msgbtn[data-title]').forEach(b=>{b.dataset.t=`Hi LeiteMelo! I'd like to order: ${b.dataset.title}${v?` (${vLabel(p)}: ${v.name})`:''}.\nQuantity: 1\nPersonalization: `})}
+function initVariants(root,products){if(!root)return;
+  root.querySelectorAll('.card').forEach(card=>{
+    const sel=card.querySelector('.vsel');if(!sel)return;
+    const p=(products||[]).find(x=>String(x.id)===String(card.dataset.id));
+    if(!p||!variantsOf(p).length)return;
+    card._p=p;applyVariant(card,p,sel.value===''?null:variantsOf(p)[+sel.value])});
+  if(root._vbound)return;root._vbound=true;
+  root.addEventListener('change',ev=>{const sel=ev.target.closest&&ev.target.closest('.vsel');if(!sel)return;
+    const card=sel.closest('.card');if(card&&card._p)applyVariant(card,card._p,sel.value===''?null:variantsOf(card._p)[+sel.value])});
+}
+$('coll').innerHTML=ps.map(p=>`<article class="card" data-id="${e(p.id)}"><div class="media"><img src="${e(p.image)}" alt="${e(p.title)}" loading="lazy" data-role="img">${p.imageTag?`<span class="tag ph">${e(p.imageTag)}</span>`:''}</div><p class="vendor">${e(p.method||'Personalized')}</p><h3>${e(p.title)}</h3>${variantPicker(p)}<p class="rvdesc">${e(p.description)}</p><p class="mat">Personalize: ${e(p.personalization)}</p>${p.priceLabel?`<p class="plabel">${e(p.priceLabel)}</p>`:''}<p class="price">${e(p.price)}</p>${p.availability?`<p class="avail">${e(p.availability)}</p>`:''}<button class="pbtn msgbtn" data-t="${e(`Hi LeiteMelo! I'd like to order: ${p.title}.\nQuantity: 1\nPersonalization: `)}" data-title="${e(p.title)}">Personalize &amp; order</button></article>`).join('');
 $('coll').hidden=false;$('coll-h').textContent='The New Collection';$('coll-p').textContent='Every piece is personalized for you. Tap a product to message us — we reply with a free mockup and quote.';
-$('coll').querySelectorAll('.msgbtn').forEach(b=>b.addEventListener('click',ev=>{ev.preventDefault();openCh(b.dataset.t)}));}catch(err){}})();
+$('coll').querySelectorAll('.msgbtn').forEach(b=>b.addEventListener('click',ev=>{ev.preventDefault();openCh(b.dataset.t)}));initVariants($('coll'),ps);}catch(err){}})();
 </script></body></html>
