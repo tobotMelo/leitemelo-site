@@ -1671,13 +1671,34 @@
       "variants": [
         {
           "name": "Baseball",
-          "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/baseball.jpg"
+          "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/baseball.jpg",
+          "types": [
+            {
+              "name": "Male Version",
+              "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/baseball.jpg"
+            },
+            {
+              "name": "Female Version",
+              "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/baseball-female.jpg?v=30"
+            }
+          ]
         },
         {
           "name": "Basketball",
-          "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/basketball.jpg"
+          "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/basketball.jpg",
+          "types": [
+            {
+              "name": "Male Version",
+              "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/basketball.jpg"
+            },
+            {
+              "name": "Female Version",
+              "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/basketball-female.jpg?v=30"
+            }
+          ]
         }
-      ]
+      ],
+      "typeLabel": "Type"
     },
     {
       "status": "Accepted",
