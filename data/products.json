@@ -426,7 +426,70 @@
       "price": "$35",
       "image": "images/products/h02-milestones-memories-ornaments/main.jpg",
       "method": "Laser engraving",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "Anniversary",
+          "image": "images/products/h02-milestones-memories-ornaments/anniversary.jpg"
+        },
+        {
+          "name": "Baby on the Way",
+          "image": "images/products/h02-milestones-memories-ornaments/baby-on-the-way.jpg"
+        },
+        {
+          "name": "Stork",
+          "image": "images/products/h02-milestones-memories-ornaments/stork.jpg"
+        },
+        {
+          "name": "Engaged",
+          "image": "images/products/h02-milestones-memories-ornaments/engaged.jpg"
+        },
+        {
+          "name": "First Christmas",
+          "image": "images/products/h02-milestones-memories-ornaments/first-christmas.jpg"
+        },
+        {
+          "name": "First Home",
+          "image": "images/products/h02-milestones-memories-ornaments/first-home.jpg"
+        },
+        {
+          "name": "Forever Loved (Cat)",
+          "image": "images/products/h02-milestones-memories-ornaments/forever-loved-cat.jpg"
+        },
+        {
+          "name": "Forever Loved (Dog)",
+          "image": "images/products/h02-milestones-memories-ornaments/forever-loved-dog.jpg"
+        },
+        {
+          "name": "Retirement",
+          "image": "images/products/h02-milestones-memories-ornaments/retirement.jpg"
+        },
+        {
+          "name": "Memorial",
+          "image": "images/products/h02-milestones-memories-ornaments/memorial.jpg"
+        },
+        {
+          "name": "Just Married",
+          "image": "images/products/h02-milestones-memories-ornaments/just-married.jpg"
+        },
+        {
+          "name": "New Apartment",
+          "image": "images/products/h02-milestones-memories-ornaments/new-apartment.jpg"
+        },
+        {
+          "name": "Graduation",
+          "image": "images/products/h02-milestones-memories-ornaments/graduation.jpg"
+        },
+        {
+          "name": "New Home",
+          "image": "images/products/h02-milestones-memories-ornaments/new-home.jpg"
+        },
+        {
+          "name": "New Job",
+          "image": "images/products/h02-milestones-memories-ornaments/new-job.jpg"
+        }
+      ]
     },
     {
       "status": "Accepted",
@@ -439,7 +502,54 @@
       "price": "$35",
       "image": "images/products/h03-faith-hope-ornaments/main.jpg",
       "method": "Laser engraving",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "Believe",
+          "image": "images/products/h03-faith-hope-ornaments/believe.jpg"
+        },
+        {
+          "name": "Christ the Savior Is Born",
+          "image": "images/products/h03-faith-hope-ornaments/christ-the-savior-is-born.jpg"
+        },
+        {
+          "name": "Christmas Begins with Christ",
+          "image": "images/products/h03-faith-hope-ornaments/christmas-begins-with-christ.jpg"
+        },
+        {
+          "name": "Glory to the Newborn King",
+          "image": "images/products/h03-faith-hope-ornaments/glory-to-the-newborn-king.jpg"
+        },
+        {
+          "name": "Jesus Our Savior Is Born",
+          "image": "images/products/h03-faith-hope-ornaments/jesus-our-savior-is-born.jpg"
+        },
+        {
+          "name": "Joy to the World, the Lord Is Come",
+          "image": "images/products/h03-faith-hope-ornaments/joy-to-the-world-the-lord-is-come.jpg"
+        },
+        {
+          "name": "O Come Let Us Adore Him",
+          "image": "images/products/h03-faith-hope-ornaments/o-come-let-us-adore-him.jpg"
+        },
+        {
+          "name": "Silent Night, Holy Night",
+          "image": "images/products/h03-faith-hope-ornaments/silent-night-holy-night.jpg"
+        },
+        {
+          "name": "True Story",
+          "image": "images/products/h03-faith-hope-ornaments/true-story.jpg"
+        },
+        {
+          "name": "True Story 2",
+          "image": "images/products/h03-faith-hope-ornaments/true-story-2.jpg"
+        },
+        {
+          "name": "We Walk by Faith, Not by Sight",
+          "image": "images/products/h03-faith-hope-ornaments/we-walk-by-faith-not-by-sight.jpg"
+        }
+      ]
     },
     {
       "status": "Accepted",
@@ -452,7 +562,50 @@
       "price": "$35",
       "image": "images/products/h04-coffee-tea-ornaments/main.jpg",
       "method": "Laser engraving",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "All I Want for Christmas Is More Coffee",
+          "image": "images/products/h04-coffee-tea-ornaments/all-i-want-for-christmas-is-more-coffee.jpg"
+        },
+        {
+          "name": "Baby It's Cold Outside, Let's Make Coffee!",
+          "image": "images/products/h04-coffee-tea-ornaments/baby-its-cold-outside-lets-make-coffee.jpg"
+        },
+        {
+          "name": "Have a Brew-tiful Christmas",
+          "image": "images/products/h04-coffee-tea-ornaments/have-a-brew-tiful-christmas.jpg"
+        },
+        {
+          "name": "I Run on Coffee & Christmas Cheer",
+          "image": "images/products/h04-coffee-tea-ornaments/i-run-on-coffee-christmas-cheer.jpg"
+        },
+        {
+          "name": "It's Beginning to Look Latte Like Christmas",
+          "image": "images/products/h04-coffee-tea-ornaments/its-beginning-to-look-latte-like-christmas.jpg"
+        },
+        {
+          "name": "Let It Snow! As Long as I Have My Coffee",
+          "image": "images/products/h04-coffee-tea-ornaments/let-it-snow-as-long-as-i-have-my-coffee.jpg"
+        },
+        {
+          "name": "Oh Christmas Tea, Oh Christmas Tea",
+          "image": "images/products/h04-coffee-tea-ornaments/oh-christmas-tea-oh-christmas-tea.jpg"
+        },
+        {
+          "name": "Teas the Season",
+          "image": "images/products/h04-coffee-tea-ornaments/teas-the-season.jpg"
+        },
+        {
+          "name": "Warm and Cozy",
+          "image": "images/products/h04-coffee-tea-ornaments/warm-and-cozy.jpg"
+        },
+        {
+          "name": "You're My Favorite Human Bean",
+          "image": "images/products/h04-coffee-tea-ornaments/youre-my-favorite-human-bean.jpg"
+        }
+      ]
     },
     {
       "status": "Accepted",
@@ -465,7 +618,58 @@
       "price": "$35",
       "image": "images/products/h06-great-outdoors-ornaments/main.jpg",
       "method": "Laser engraving",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "Camping Scene",
+          "image": "images/products/h06-great-outdoors-ornaments/camping-scene.jpg"
+        },
+        {
+          "name": "Canoe Scene 1",
+          "image": "images/products/h06-great-outdoors-ornaments/canoe-scene-1.jpg"
+        },
+        {
+          "name": "Canoe Scene 2",
+          "image": "images/products/h06-great-outdoors-ornaments/canoe-scene-2.jpg"
+        },
+        {
+          "name": "Canoe Scene 3",
+          "image": "images/products/h06-great-outdoors-ornaments/canoe-scene-3.jpg"
+        },
+        {
+          "name": "Compass 1",
+          "image": "images/products/h06-great-outdoors-ornaments/compass-1.jpg"
+        },
+        {
+          "name": "Compass 2",
+          "image": "images/products/h06-great-outdoors-ornaments/compass-2.jpg"
+        },
+        {
+          "name": "Cottage Scene 1",
+          "image": "images/products/h06-great-outdoors-ornaments/cottage-scene-1.jpg"
+        },
+        {
+          "name": "Cottage Scene 2",
+          "image": "images/products/h06-great-outdoors-ornaments/cottage-scene-2.jpg"
+        },
+        {
+          "name": "Deer",
+          "image": "images/products/h06-great-outdoors-ornaments/deer.jpg"
+        },
+        {
+          "name": "Moose",
+          "image": "images/products/h06-great-outdoors-ornaments/moose.jpg"
+        },
+        {
+          "name": "Mountain",
+          "image": "images/products/h06-great-outdoors-ornaments/mountain.jpg"
+        },
+        {
+          "name": "Muskoka Chair",
+          "image": "images/products/h06-great-outdoors-ornaments/muskoka-chair.jpg"
+        }
+      ]
     },
     {
       "status": "Accepted",
@@ -706,7 +910,54 @@
       "price": "$35",
       "image": "images/products/h13-firefighter-thank-you-sign/main.jpg",
       "method": "Laser engraving",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "Double Layer Circle",
+          "image": "images/products/h13-firefighter-thank-you-sign/double-layer-circle.jpg"
+        },
+        {
+          "name": "Double Layer Horizontal 1",
+          "image": "images/products/h13-firefighter-thank-you-sign/double-layer-horizontal-1.jpg"
+        },
+        {
+          "name": "Double Layer Horizontal 2",
+          "image": "images/products/h13-firefighter-thank-you-sign/double-layer-horizontal-2.jpg"
+        },
+        {
+          "name": "Double Layer Vertical",
+          "image": "images/products/h13-firefighter-thank-you-sign/double-layer-vertical.jpg"
+        },
+        {
+          "name": "Single Layer Circle",
+          "image": "images/products/h13-firefighter-thank-you-sign/single-layer-circle.jpg"
+        },
+        {
+          "name": "Single Layer Flag",
+          "image": "images/products/h13-firefighter-thank-you-sign/single-layer-flag.jpg"
+        },
+        {
+          "name": "Single Layer Vertical",
+          "image": "images/products/h13-firefighter-thank-you-sign/single-layer-vertical.jpg"
+        },
+        {
+          "name": "Single Layer Landscape 1",
+          "image": "images/products/h13-firefighter-thank-you-sign/single-layer-landscape-1.jpg"
+        },
+        {
+          "name": "Single Layer Landscape 2",
+          "image": "images/products/h13-firefighter-thank-you-sign/single-layer-landscape-2.jpg"
+        },
+        {
+          "name": "Single Layer Portrait 1",
+          "image": "images/products/h13-firefighter-thank-you-sign/single-layer-portrait-1.jpg"
+        },
+        {
+          "name": "Single Layer Portrait 2",
+          "image": "images/products/h13-firefighter-thank-you-sign/single-layer-portrait-2.jpg"
+        }
+      ]
     },
     {
       "status": "Accepted",
@@ -719,7 +970,66 @@
       "price": "$35",
       "image": "images/products/h05-funny-wine-ornaments/main.jpg",
       "method": "Laser engraving",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "Christmas Time Is Better with Wine",
+          "image": "images/products/h05-funny-wine-ornaments/christmas-time-is-better-with-wine.jpg"
+        },
+        {
+          "name": "Closer to Jolly with Every Sip",
+          "image": "images/products/h05-funny-wine-ornaments/closer-to-jolly-with-every-sip.jpg"
+        },
+        {
+          "name": "Ho Ho Ho and Let It Flow",
+          "image": "images/products/h05-funny-wine-ornaments/ho-ho-ho-and-let-it-flow.jpg"
+        },
+        {
+          "name": "Holiday Workout and Repeat",
+          "image": "images/products/h05-funny-wine-ornaments/holiday-workout-and-repeat.jpg"
+        },
+        {
+          "name": "I Need a Huge Glass of Wine (Female)",
+          "image": "images/products/h05-funny-wine-ornaments/i-need-a-huge-glass-of-wine-female.jpg"
+        },
+        {
+          "name": "I Need a Huge Glass of Wine (Male)",
+          "image": "images/products/h05-funny-wine-ornaments/i-need-a-huge-glass-of-wine-male.jpg"
+        },
+        {
+          "name": "I'm Dreaming of a White Christmas",
+          "image": "images/products/h05-funny-wine-ornaments/im-dreaming-of-a-white-christmas.jpg"
+        },
+        {
+          "name": "I'm Dreaming of a White Christmas but Red Is Also Fine",
+          "image": "images/products/h05-funny-wine-ornaments/im-dreaming-of-a-white-christmas-but-red-is-also-fine.jpg"
+        },
+        {
+          "name": "It's the Most Wonderful Wine of the Year",
+          "image": "images/products/h05-funny-wine-ornaments/its-the-most-wonderful-wine-of-the-year.jpg"
+        },
+        {
+          "name": "My Doctor Says I Need Glasses",
+          "image": "images/products/h05-funny-wine-ornaments/my-doctor-says-i-need-glasses.jpg"
+        },
+        {
+          "name": "Snow Is Falling, Wine Is Calling",
+          "image": "images/products/h05-funny-wine-ornaments/snow-is-falling-wine-is-calling.jpg"
+        },
+        {
+          "name": "The Tree Isn't the Only Thing Getting Lit Tonight",
+          "image": "images/products/h05-funny-wine-ornaments/the-tree-isnt-the-only-thing-getting-lit-tonight.jpg"
+        },
+        {
+          "name": "Today's Forecast: 99% Chance of Wine",
+          "image": "images/products/h05-funny-wine-ornaments/todays-forecast-99-chance-of-wine.jpg"
+        },
+        {
+          "name": "Wine a Little, You Will Feel Better",
+          "image": "images/products/h05-funny-wine-ornaments/wine-a-little-you-will-feel-better.jpg"
+        }
+      ]
     },
     {
       "status": "Accepted",
@@ -732,7 +1042,22 @@
       "price": "$35",
       "image": "images/products/h08-usa-ornaments.jpg",
       "method": "Laser engraving",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "name": "USA",
+          "image": "images/products/h08-usa-ornaments/usa.jpg"
+        },
+        {
+          "name": "Land of the Free",
+          "image": "images/products/h08-usa-ornaments/land-of-the-free.jpg"
+        },
+        {
+          "name": "Sweet Land of Liberty",
+          "image": "images/products/h08-usa-ornaments/sweet-land-of-liberty.jpg"
+        }
+      ]
     },
     {
       "status": "Accepted",
@@ -758,7 +1083,18 @@
       "price": "$35",
       "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/main.jpg",
       "method": "Laser engraving",
-      "updated": "2026-10-15"
+      "updated": "2026-10-15",
+      "variantLabel": "Sport",
+      "variants": [
+        {
+          "name": "Soccer",
+          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/soccer.jpg"
+        },
+        {
+          "name": "Cheer",
+          "image": "images/products/h10-sports-spotlight-ornaments-soccer-cheer/cheer.jpg"
+        }
+      ]
     },
     {
       "status": "Accepted",
@@ -771,7 +1107,18 @@
       "price": "$35",
       "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/main.jpg",
       "method": "Laser engraving",
-      "updated": "2026-10-15"
+      "updated": "2026-10-15",
+      "variantLabel": "Sport",
+      "variants": [
+        {
+          "name": "Baseball",
+          "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/baseball.jpg"
+        },
+        {
+          "name": "Basketball",
+          "image": "images/products/h12-sports-spotlight-jersey-signs-baseball-basketball/basketball.jpg"
+        }
+      ]
     }
   ]
 }
