@@ -158,7 +158,7 @@ function applyVariant(card,p){if(!card||!p)return;
   const styleImg=(v&&si>=0&&Array.isArray(v.styleImages)&&v.styleImages[si])||(s&&s.image)||null;
   const src=(t&&t.image)||styleImg||(v&&v.image)||p.image;
   const names=[v&&v.name,t&&t.name,s&&s.name].filter(Boolean);
-  if(img){img.src=vsrc(src);img.alt=names.length?`${p.title}, ${names.join(', ')}`:p.title}
+  if(img){img.src=vsrc(src);img.alt=names.length?`${p.title}, ${names.join(', ')}`:(p.imageAlt||p.title)}
   card.querySelectorAll('.vcap').forEach(c=>c.remove());
   const parts=[];
   if(v)parts.push(`${vLabel(p)}: ${v.name}`);
@@ -189,7 +189,7 @@ function fillTypes(card,p,v){
   }
   lab.hidden=ts.length<2;
 }
-$('coll').innerHTML=ps.map(p=>`<article class="card" data-id="${e(p.id)}"><div class="media"><img src="${e(p.image)}" alt="${e(p.title)}" loading="lazy" data-role="img">${p.imageTag?`<span class="tag ph">${e(p.imageTag)}</span>`:''}</div><h3>${e(p.title)}</h3><div class="picks">${variantPicker(p)}${typePicker(p)}${stylePicker(p)}</div>${p.priceLabel?`<p class="plabel">${e(p.priceLabel)}</p>`:''}<p class="price">${e(p.price)}</p>${p.availability?`<p class="avail">${e(p.availability)}</p>`:''}<button class="pbtn msgbtn" data-t="${e(`Hi LeiteMelo! I'd like to order: ${p.title}.\nQuantity: 1\nPersonalization: `)}" data-title="${e(p.title)}">Personalize &amp; order</button></article>`).join('');
+$('coll').innerHTML=ps.map(p=>`<article class="card" data-id="${e(p.id)}"><div class="media"><img src="${e(p.image)}" alt="${e(p.imageAlt||p.title)}" loading="lazy" data-role="img">${p.imageTag?`<span class="tag ph">${e(p.imageTag)}</span>`:''}</div><h3>${e(p.title)}</h3><div class="picks">${variantPicker(p)}${typePicker(p)}${stylePicker(p)}</div>${p.priceLabel?`<p class="plabel">${e(p.priceLabel)}</p>`:''}<p class="price">${e(p.price)}</p>${p.availability?`<p class="avail">${e(p.availability)}</p>`:''}<button class="pbtn msgbtn" data-t="${e(`Hi LeiteMelo! I'd like to order: ${p.title}.\nQuantity: 1\nPersonalization: `)}" data-title="${e(p.title)}">Personalize &amp; order</button></article>`).join('');
 $('coll').hidden=false;$('coll-h').textContent='The New Collection';$('coll-p').textContent='Every piece is personalized for you. Tap a product to message us — we reply with a free mockup and quote.';
 $('coll').querySelectorAll('.msgbtn').forEach(b=>b.addEventListener('click',ev=>{ev.preventDefault();openCh(b.dataset.t)}));initVariants($('coll'),ps);}catch(err){}})();
 /* Tap-to-enlarge photo viewer. Vanilla JS, no dependencies.
@@ -217,9 +217,10 @@ function basePath(u){try{return new URL(u,location.href).pathname}catch(e){retur
 function galleryFor(card){
   const p=card._p||(window.__lmProducts||[]).find(x=>String(x.id)===String(card.dataset.id));const out=[];const seen=new Set();
   const add=(u,label)=>{if(!u)return;const k=basePath(pre(u));if(seen.has(k))return;seen.add(k);out.push({src:pre(u),label})};
-  if(p){add(p.image,p.title);(Array.isArray(p.variants)?p.variants:[]).forEach(v=>v&&add(v.image,`${p.title}, ${v.name}`));
+  if(p){add(p.image,p.imageAlt||p.title);(Array.isArray(p.variants)?p.variants:[]).forEach(v=>v&&add(v.image,`${p.title}, ${v.name}`));
     (Array.isArray(p.variants)?p.variants:[]).forEach(v=>v&&Array.isArray(v.types)&&v.types.forEach(t=>t&&add(t.image,`${p.title}, ${v.name}, ${t.name}`)));
-    (Array.isArray(p.styles)?p.styles:[]).forEach(s=>s&&s.image&&add(s.image,`${p.title}, ${s.name}`))}
+    (Array.isArray(p.styles)?p.styles:[]).forEach(s=>s&&s.image&&add(s.image,`${p.title}, ${s.name}`));
+    (Array.isArray(p.gallery)?p.gallery:[]).forEach(g=>g&&add(g.image,g.alt||(g.name?`${p.title}, ${g.name}`:p.title)))}
   const cur=card.querySelector('[data-role="img"]');
   let start=0;
   // Use the src attribute (the photo the picker chose). currentSrc can still point at the previous
