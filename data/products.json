@@ -1741,6 +1741,83 @@
       "status": "Accepted",
       "qa": "approved",
       "priceConfirmed": true,
+      "id": "p028-north-pole-elf-squad",
+      "title": "North Pole Elf Squad",
+      "description": "A 10-card set of printed Christmas elf trading cards. The set has Ethan the cookie baker, Camila the toymaker, Luna the snow sculptor, Mateo the mail sorter, Isabella the light stringer and Elijah the cocoa maker. It also has Emma the gift wrapper (rare), Noah the reindeer keeper (rare), Sebastian the star navigator (legendary) and Olivia the aurora painter (legendary). A card back and a letter from the North Pole come with the set. The cards are printed. There is no digital download. Pickup is in Spring, TX, and payment is by Venmo. $49.99. Message us to order.",
+      "personalization": "This set is not personalized. The 10 elves, the card back and the letter come as shown.",
+      "price": "$49.99",
+      "image": "images/products/p028-north-pole-elf-squad/main.jpg?v=32",
+      "imageAlt": "North Pole Elf Squad 10-card set fanned on a wood table, with Olivia the aurora painter in front",
+      "method": "UV printing",
+      "availability": "Pickup in Spring, TX. Pay by Venmo.",
+      "updated": "2026-12-04",
+      "gallery": [
+        {
+          "image": "images/products/p028-north-pole-elf-squad/ethan.jpg?v=32",
+          "alt": "Ethan the cookie baker, North Pole Elf Squad trading card, common",
+          "name": "Ethan the cookie baker"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/camila.jpg?v=32",
+          "alt": "Camila the toymaker, North Pole Elf Squad trading card, common",
+          "name": "Camila the toymaker"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/luna.jpg?v=32",
+          "alt": "Luna the snow sculptor, North Pole Elf Squad trading card, common",
+          "name": "Luna the snow sculptor"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/mateo.jpg?v=32",
+          "alt": "Mateo the mail sorter, North Pole Elf Squad trading card, common",
+          "name": "Mateo the mail sorter"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/isabella.jpg?v=32",
+          "alt": "Isabella the light stringer, North Pole Elf Squad trading card, common",
+          "name": "Isabella the light stringer"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/elijah.jpg?v=32",
+          "alt": "Elijah the cocoa maker, North Pole Elf Squad trading card, common",
+          "name": "Elijah the cocoa maker"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/emma.jpg?v=32",
+          "alt": "Emma the gift wrapper, North Pole Elf Squad trading card, rare",
+          "name": "Emma the gift wrapper"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/noah.jpg?v=32",
+          "alt": "Noah the reindeer keeper, North Pole Elf Squad trading card, rare",
+          "name": "Noah the reindeer keeper"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/sebastian.jpg?v=32",
+          "alt": "Sebastian the star navigator, North Pole Elf Squad trading card, legendary",
+          "name": "Sebastian the star navigator"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/olivia.jpg?v=32",
+          "alt": "Olivia the aurora painter, North Pole Elf Squad trading card, legendary",
+          "name": "Olivia the aurora painter"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/back.jpg?v=32",
+          "alt": "North Pole Elf Squad card back, Santa hat on a navy field",
+          "name": "Card back"
+        },
+        {
+          "image": "images/products/p028-north-pole-elf-squad/letter.jpg?v=32",
+          "alt": "Letter from the North Pole that comes with the North Pole Elf Squad card set",
+          "name": "North Pole letter"
+        }
+      ]
+    },
+    {
+      "status": "Accepted",
+      "qa": "approved",
+      "priceConfirmed": true,
       "id": "h14-educational-ornaments",
       "title": "Educational Ornaments",
       "description": "Engraved ornaments for teachers and school staff, with the role in the center and an optional name. Each design comes with or without the school icons around the edge. Shown painted; ours is natural wood. $35. Message us to order.",
