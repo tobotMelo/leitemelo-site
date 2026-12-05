@@ -259,3 +259,4 @@ body.lb-open{overflow:hidden}
 .coll .card>h3{margin:1.2rem 0 .2rem}
 .coll .card>.price{margin:.6rem 0 1rem}
 .coll .pbtn{margin-top:0}
+.coll .card>.price .avail{display:block;width:fit-content;margin:.45rem 0 0}

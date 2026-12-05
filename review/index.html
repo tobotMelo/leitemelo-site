@@ -3,7 +3,7 @@
 <title>Product Review · LeiteMelo (internal)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Red+Hat+Display:wght@300;400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=17"><link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<link rel="stylesheet" href="../styles.css?v=18"><link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
 <style>
 .rvlogin{padding:0 1.6rem 4rem;width:100%;box-sizing:border-box}
 .rvlogin form{display:grid;gap:1.2rem}
@@ -139,8 +139,7 @@ async function publish(msg){const pub={version:2,updated:today(),note:'Public, a
   for(let a=0;a<2;a++){const f=await getFile(SITE,PUB);const r=await putFile(SITE,PUB,pub,f.sha,'Publish: '+msg);if(r.ok)return pub.products.length;if(a===0&&(r.status===409||r.status===422))continue;throw 'Public site update failed ('+r.status+').'}}
 function card(p){const st=p.status||'Pending',qa=(p.qa||'pending').toLowerCase(),why=gate(p),ok=!why.length;
 return `<article class="card rvcard${p.hold?' held':''}" data-id="${esc(p.id)}"><div class="media"><img src="../${esc(p.image)}" alt="${esc(p.imageAlt||p.title)}" loading="lazy" data-role="img"><span class="tag st-${st.toLowerCase()}">${esc(st)}</span><span class="tag qa qa-${esc(qa)}">QA: ${esc(qa)}</span>${p.hold?'<span class="tag hold">Hold</span>':''}${p.imageTag?`<span class="tag ph">${esc(p.imageTag)}</span>`:''}</div>
-<h3>${esc(p.title)}</h3><div class="picks">${variantPicker(p)}${typePicker(p)}${stylePicker(p)}</div>${p.priceLabel?`<p class="plabel">${esc(p.priceLabel)}</p>`:''}<p class="price">${p.priceConfirmed===true&&p.price&&p.price!=='TBD'?esc(p.price):'Price TBD'}</p>${p.researchRange?`<p class="rvrange">Research range, not your price: ${esc(p.researchRange)}</p>`:''}
-${p.availability?`<p class="avail">${esc(p.availability)}</p>`:''}${p.activeUntil?`<p class="rvnote">Seasonal: shown until ${esc(p.activeUntil)}</p>`:''}
+<h3>${esc(p.title)}</h3><div class="picks">${variantPicker(p)}${typePicker(p)}${stylePicker(p)}</div>${p.priceLabel?`<p class="plabel">${esc(p.priceLabel)}</p>`:''}<p class="price">${p.priceConfirmed===true&&p.price&&p.price!=='TBD'?esc(p.price):'Price TBD'}${p.availability?`<span class="avail">${esc(p.availability)}</span>`:''}</p>${p.researchRange?`<p class="rvrange">Research range, not your price: ${esc(p.researchRange)}</p>`:''}${p.activeUntil?`<p class="rvnote">Seasonal: shown until ${esc(p.activeUntil)}</p>`:''}
 ${p.hold?`<p class="rvnote holdr">Hold: ${esc(p.holdReason||'')}</p>`:''}${p.note?`<p class="rvnote">Note: ${esc(p.note)}</p>`:''}${p.qaNote?`<p class="rvnote">QA note: ${esc(p.qaNote)}</p>`:''}<p class="mat small">Updated ${esc(p.updated||'')}</p>
 <div class="rvact"><button class="btn sm acc" data-a="Accepted" ${st==='Accepted'||!ok?'disabled':''} ${!ok?`title="Can't accept: ${esc(why.join(', '))}"`:''}>Accept</button><button class="pbtn rej" data-a="Rejected" ${st==='Rejected'?'disabled':''}>Reject</button>${!ok&&st!=='Accepted'?`<p class="rvwhy">Accept locked: ${esc(why.join(', '))}.</p>`:''}${st!=='Pending'?'<button class="ulink rst" data-a="Pending">Reset to pending</button>':''}</div></article>`}
 function render(){const ps=data.products,c=s=>ps.filter(p=>s==='All'||p.status===s).length;
